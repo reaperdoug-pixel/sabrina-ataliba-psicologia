@@ -1,0 +1,55 @@
+/* ======================================================================
+   Privacy Policy Page
+   ====================================================================== */
+
+@layer sections {
+  .privacy-page {
+    padding: calc(var(--header-height) + var(--space-16)) 0 var(--space-20);
+    background-color: var(--color-bg);
+  }
+
+  .privacy-page__content {
+    max-width: 780px;
+  }
+
+  .privacy-page__intro {
+    margin-bottom: var(--space-10);
+    color: var(--color-text-muted);
+    font-size: var(--font-size-md);
+  }
+
+  .privacy-page__section {
+    padding: var(--space-8);
+    margin-bottom: var(--space-6);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .privacy-page__section h2 {
+    margin-bottom: var(--space-3);
+    font-size: var(--font-size-xl);
+  }
+
+  .privacy-page__section p,
+  .privacy-page__section li {
+    color: var(--color-text-muted);
+  }
+
+  .privacy-page__section ul {
+    padding-left: var(--space-6);
+    list-style: disc;
+  }
+
+  .privacy-page__section li + li {
+    margin-top: var(--space-2);
+  }
+
+  .privacy-page__section a {
+    color: var(--color-primary);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+}

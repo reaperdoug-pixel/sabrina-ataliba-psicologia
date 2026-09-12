@@ -1,0 +1,46 @@
+/* ==========================================================================
+   Animations & Motion Accessibility
+   @layer utilities
+   ========================================================================== */
+
+@layer utilities {
+  .fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .fade-in.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Stagger Delays para grids e listas */
+  .delay-1 { transition-delay: 100ms; }
+  .delay-2 { transition-delay: 200ms; }
+  .delay-3 { transition-delay: 300ms; }
+  .delay-4 { transition-delay: 400ms; }
+  .delay-5 { transition-delay: 500ms; }
+
+  /* WCAG 2.1 AA: Respeito a usuários com sensibilidade vestibular / vertigem */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+
+    .fade-in {
+      opacity: 1 !important;
+      transform: none !important;
+    }
+
+    .whatsapp-float::before {
+      animation: none !important;
+    }
+  }
+}

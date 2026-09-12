@@ -1,0 +1,9 @@
+# Vercel project linkage and local environment files
+.vercel/
+.env
+.env.*
+!.env.example
+
+# Local editor and operating-system metadata
+.DS_Store
+Thumbs.db
