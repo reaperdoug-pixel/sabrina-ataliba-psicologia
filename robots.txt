@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sabrinaataliba.com.br/sitemap.xml
+Sitemap: https://www.sabrinaatalibapsicologa.com.br/sitemap.xml
