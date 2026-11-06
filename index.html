@@ -75,8 +75,29 @@
         {
           "@type": "MedicalTherapy",
           "name": "Desenvolvimento de Autoestima e Autoconhecimento"
+        },
+        {
+          "@type": "MedicalTherapy",
+          "name": "Apoio Psicológico na Gestação e no Pós-parto"
+        },
+        {
+          "@type": "DiagnosticProcedure",
+          "name": "Avaliação Neuropsicológica (presencial)"
         }
       ],
+      "sameAs": [
+        "https://www.instagram.com/psi_sabrinaataliba/"
+      ],
+      "founder": {
+        "@type": "Person",
+        "name": "Sabrina Mariano Paes Ataliba",
+        "jobTitle": "Psicóloga Clínica e Neuropsicóloga",
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Unisuam" },
+          { "@type": "CollegeOrUniversity", "name": "Faculdade Iguaçu" }
+        ],
+        "sameAs": ["https://www.instagram.com/psi_sabrinaataliba/"]
+      },
       "address": {
         "@type": "PostalAddress",
         "addressCountry": "BR",
@@ -98,14 +119,29 @@
             <nav class="header__nav" id="nav-menu" aria-label="Navegação Principal">
                 <ul class="header__menu">
                     <li><a href="#inicio" class="header__link active">Início</a></li>
-                    <li><a href="#especialidades" class="header__link">Como Posso Ajudar</a></li>
-                    <li><a href="#sobre" class="header__link">Sobre Mim</a></li>
-                    <li><a href="#como-funciona" class="header__link">Terapia Online</a></li>
+                    <li><a href="#especialidades" class="header__link">Como posso ajudar</a></li>
+                    <li><a href="#sobre" class="header__link">Sobre mim</a></li>
+                    <li class="header__dropdown">
+                        <button type="button" class="header__link header__dropdown-toggle" aria-expanded="false" aria-controls="submenu-servicos">
+                            Serviços
+                            <svg class="header__chevron" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </button>
+                        <ul class="header__submenu" id="submenu-servicos">
+                            <li><a href="#como-funciona" class="header__sublink">Terapia online</a></li>
+                            <li><a href="#avaliacao" class="header__sublink">Avaliação neuropsicológica</a></li>
+                            <li><a href="palestras.html#empresas" class="header__sublink">Palestras empresariais</a></li>
+                            <li><a href="palestras.html#escolas" class="header__sublink">Palestras educacionais</a></li>
+                        </ul>
+                    </li>
                     <li><a href="#faq" class="header__link">Dúvidas</a></li>
                     <li><a href="#contato" class="header__link">Contato</a></li>
                 </ul>
+                <a href="https://www.instagram.com/psi_sabrinaataliba/" target="_blank" rel="noopener noreferrer" class="header__social" aria-label="Instagram de Sabrina Ataliba">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.75" fill="currentColor" stroke="none"></circle></svg>
+                    <span class="header__social-label">Instagram</span>
+                </a>
                 <a href="https://wa.me/5521977441165?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20as%20sess%C3%B5es%20de%20terapia%20online%20com%20a%20Psic%C3%B3loga%20Sabrina%20Ataliba." target="_blank" rel="noopener noreferrer" class="btn btn--primary header__cta">
-                    Agendar Sessão
+                    Agendar sessão
                 </a>
             </nav>
 
@@ -122,40 +158,25 @@
         <section class="hero" id="inicio">
             <div class="hero__container">
                 <div class="hero__content">
-                    <div class="badge fade-in">
-                        <span class="badge__dot"></span>
-                        <span>Atendimento 100% Online e Seguro</span>
-                    </div>
                     <h1 class="hero__title fade-in">
-                        Um espaço seguro e acolhedor para cuidar da sua <span class="text-accent">saúde emocional</span>.
+                        Psicoterapia online com <span class="text-accent">escuta humanista</span>, para adultos e adolescentes
                     </h1>
                     <p class="hero__subtitle fade-in">
-                        Psicoterapia online para <strong>adultos e adolescentes</strong>. Encontre clareza, autoconhecimento e equilíbrio para os momentos de transição e desafios da vida.
+                        Sessões por vídeo, de onde você estiver. Um lugar reservado para falar do que pesa e entender o que você sente, sem pressa e sem julgamento.
                     </p>
                     <div class="hero__actions fade-in">
                         <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20gostaria%20de%20agendar%20uma%20consulta%20de%20terapia%20online." target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg">
-                            <span>Agendar Primeira Sessão</span>
+                            <span>Agendar primeira sessão</span>
                             <svg class="btn__icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <line x1="5" y1="12" x2="19" y2="12"></line>
                                 <polyline points="12 5 19 12 12 19"></polyline>
                             </svg>
                         </a>
-                        <a href="#como-funciona" class="btn btn--outline btn--lg">Como Funciona</a>
+                        <a href="#como-funciona" class="hero__text-link">Como funciona a terapia online</a>
                     </div>
-                    <div class="hero__trust fade-in">
-                        <div class="hero__trust-item">
-                            <span class="hero__trust-check" aria-hidden="true">✓</span>
-                            <span>Sigilo Ético Absoluto</span>
-                        </div>
-                        <div class="hero__trust-item">
-                            <span class="hero__trust-check" aria-hidden="true">✓</span>
-                            <span>No Conforto da Sua Casa</span>
-                        </div>
-                        <div class="hero__trust-item">
-                            <span class="hero__trust-check" aria-hidden="true">✓</span>
-                            <span>CRP 05/77086 (e-Psi Ativo)</span>
-                        </div>
-                    </div>
+                    <p class="hero__meta fade-in">
+                        <strong>Sessões de 50 minutos</strong> · sigilo garantido pelo Código de Ética · CRP 05/77086
+                    </p>
                 </div>
 
                 <div class="hero__image-wrapper fade-in">
@@ -164,157 +185,75 @@
                             <source srcset="./img/Sabrina.webp" type="image/webp">
                             <img src="./img/Sabrina 1.png" alt="Foto da Psicóloga Sabrina Ataliba no consultório online" class="hero__photo" width="480" height="560" fetchpriority="high" loading="eager" decoding="async" />
                         </picture>
-                        <div class="hero__floating-badge">
-                            <div class="hero__floating-icon" aria-hidden="true">
-                                <img src="./img/Psy.svg" alt="" width="20" height="20" />
-                            </div>
-                            <div class="hero__floating-info">
-                                <span class="hero__floating-title">Sabrina Ataliba</span>
-                                <span class="hero__floating-desc">CRP 05/77086 - Atendimento Online</span>
-                            </div>
-                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Seção Especialidades / Como Posso Ajudar -->
-        <section class="container" style="padding-top: var(--space-20); padding-bottom: var(--space-20);" id="especialidades">
-            <div class="section-header fade-in">
-                <span class="section-tag">Áreas de Atuação</span>
-                <h2 class="section-title">Como posso te ajudar no dia a dia</h2>
+        <!-- Seção Especialidades / Como Posso Ajudar (v2: escolha por identificação) -->
+        <section class="container help" id="especialidades">
+            <div class="help__header fade-in">
+                <span class="section-tag">Como posso ajudar</span>
+                <h2 class="section-title">O que te traz aqui?</h2>
                 <p class="section-subtitle">
-                    A terapia é um processo sob medida para as suas necessidades. Aqui você encontra acolhimento sem julgamentos para diferentes momentos da vida.
+                    Escolha o que mais se parece com o seu momento. Você vai direto para uma conversa comigo no WhatsApp, com a mensagem já escrita.
                 </p>
             </div>
 
-            <div class="cards-grid">
-                <!-- Card 1 -->
-                <article class="card fade-in">
-                    <div class="card__icon-wrapper" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
-                        </svg>
-                    </div>
-                    <h3 class="card__title">Ansiedade & Estresse</h3>
-                    <p class="card__text">
-                        Aprenda a identificar gatilhos, desacelerar pensamentos intrusivos e desenvolver técnicas práticas de regulação emocional para recuperar a tranquilidade.
-                    </p>
-                    <div class="card__footer">
-                        <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20gostaria%20de%20conversar%20sobre%20tratamento%20de%20ansiedade." target="_blank" rel="noopener noreferrer" class="card__link">
-                            <span>Saber mais</span>
-                            <span aria-hidden="true">&rarr;</span>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- Card 2 -->
-                <article class="card fade-in delay-1">
-                    <div class="card__icon-wrapper" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
-                        </svg>
-                    </div>
-                    <h3 class="card__title">Autoestima & Autocuidado</h3>
-                    <p class="card__text">
-                        Fortaleça a autoconfiança, supere a autocrítica excessiva e construa uma relação mais amorosa e gentil com quem você é.
-                    </p>
-                    <div class="card__footer">
-                        <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20gostaria%20de%20conversar%20sobre%20autoestima%20e%20autoconhecimento." target="_blank" rel="noopener noreferrer" class="card__link">
-                            <span>Saber mais</span>
-                            <span aria-hidden="true">&rarr;</span>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- Card 3 -->
-                <article class="card fade-in delay-2">
-                    <div class="card__icon-wrapper" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="12" cy="12" r="10"></circle>
-                            <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
-                            <line x1="9" y1="9" x2="9.01" y2="9"></line>
-                            <line x1="15" y1="9" x2="15.01" y2="9"></line>
-                        </svg>
-                    </div>
-                    <h3 class="card__title">Adolescência & Identidade</h3>
-                    <p class="card__text">
-                        Apoio empático e confidencial para jovens lidarem com conflitos familiares, pressões escolares, escolha profissional e construção de identidade.
-                    </p>
-                    <div class="card__footer">
-                        <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento%20para%20adolescentes." target="_blank" rel="noopener noreferrer" class="card__link">
-                            <span>Saber mais</span>
-                            <span aria-hidden="true">&rarr;</span>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- Card 4 -->
-                <article class="card fade-in">
-                    <div class="card__icon-wrapper" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
-                            <polyline points="17 6 23 6 23 12"></polyline>
-                        </svg>
-                    </div>
-                    <h3 class="card__title">Transições & Mudanças</h3>
-                    <p class="card__text">
-                        Orientação psicológica para encarar novos ciclos: mudanças de carreira, término de relacionamentos, luto, mudanças de cidade e tomadas de decisão.
-                    </p>
-                    <div class="card__footer">
-                        <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20estou%20passando%20por%20um%20momento%20de%20transi%C3%A7%C3%A3o%20e%20gostaria%20de%20apoio." target="_blank" rel="noopener noreferrer" class="card__link">
-                            <span>Saber mais</span>
-                            <span aria-hidden="true">&rarr;</span>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- Card 5 -->
-                <article class="card fade-in delay-1">
-                    <div class="card__icon-wrapper" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                            <circle cx="9" cy="7" r="4"></circle>
-                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-                        </svg>
-                    </div>
-                    <h3 class="card__title">Relações Interpessoais</h3>
-                    <p class="card__text">
-                        Desenvolvimento de limites saudáveis, comunicação assertiva e compreensão de padrões relacionais para vínculos mais harmoniosos e autênticos.
-                    </p>
-                    <div class="card__footer">
-                        <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20gostaria%20de%20trabalhar%20quest%C3%B5es%20de%20relacionamentos." target="_blank" rel="noopener noreferrer" class="card__link">
-                            <span>Saber mais</span>
-                            <span aria-hidden="true">&rarr;</span>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- Card 6 -->
-                <article class="card fade-in delay-2">
-                    <div class="card__icon-wrapper" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="12" cy="12" r="10"></circle>
-                            <line x1="12" y1="8" x2="12" y2="12"></line>
-                            <line x1="12" y1="16" x2="12.01" y2="16"></line>
-                        </svg>
-                    </div>
-                    <h3 class="card__title">Tristeza & Desânimo</h3>
-                    <p class="card__text">
-                        Espaço de acolhimento para momentos em que a vida parece pesada. Vamos juntos resgatar o sentido, a motivação e a vitalidade emocional.
-                    </p>
-                    <div class="card__footer">
-                        <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20gostaria%20de%20apoio%20terap%C3%AAutico%20para%20des%C3%A2nimo%20e%20tristeza." target="_blank" rel="noopener noreferrer" class="card__link">
-                            <span>Saber mais</span>
-                            <span aria-hidden="true">&rarr;</span>
-                        </a>
-                    </div>
-                </article>
+            <div class="help__list">
+                <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20gostaria%20de%20conversar%20sobre%20tratamento%20de%20ansiedade." target="_blank" rel="noopener noreferrer" class="help__item fade-in">
+                    <span class="help__label">Ansiedade e estresse</span>
+                    <h3 class="help__phrase">Quero lidar melhor com a ansiedade</h3>
+                    <p class="help__desc">Identificar gatilhos, desacelerar pensamentos e recuperar a tranquilidade.</p>
+                    <span class="help__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+                </a>
+                <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20gostaria%20de%20conversar%20sobre%20autoestima%20e%20autoconhecimento." target="_blank" rel="noopener noreferrer" class="help__item fade-in delay-1">
+                    <span class="help__label">Autoestima e autocuidado</span>
+                    <h3 class="help__phrase">Quero me sentir bem comigo</h3>
+                    <p class="help__desc">Diminuir a autocrítica e construir uma relação mais gentil com quem você é.</p>
+                    <span class="help__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+                </a>
+                <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento%20para%20adolescentes." target="_blank" rel="noopener noreferrer" class="help__item fade-in">
+                    <span class="help__label">Adolescência e identidade</span>
+                    <h3 class="help__phrase">Busco apoio para um(a) adolescente</h3>
+                    <p class="help__desc">Conflitos familiares, pressão escolar, escolhas e construção de identidade.</p>
+                    <span class="help__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+                </a>
+                <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20estou%20passando%20por%20um%20momento%20de%20transi%C3%A7%C3%A3o%20e%20gostaria%20de%20apoio." target="_blank" rel="noopener noreferrer" class="help__item fade-in delay-1">
+                    <span class="help__label">Transições e mudanças</span>
+                    <h3 class="help__phrase">Estou passando por uma mudança</h3>
+                    <p class="help__desc">Carreira, fim de relacionamento, luto, mudança de cidade, decisões difíceis.</p>
+                    <span class="help__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+                </a>
+                <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20gostaria%20de%20trabalhar%20quest%C3%B5es%20de%20relacionamentos." target="_blank" rel="noopener noreferrer" class="help__item fade-in">
+                    <span class="help__label">Relações interpessoais</span>
+                    <h3 class="help__phrase">Minhas relações andam difíceis</h3>
+                    <p class="help__desc">Limites saudáveis, comunicação assertiva e padrões que se repetem.</p>
+                    <span class="help__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+                </a>
+                <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20gostaria%20de%20apoio%20terap%C3%AAutico%20para%20des%C3%A2nimo%20e%20tristeza." target="_blank" rel="noopener noreferrer" class="help__item fade-in delay-1">
+                    <span class="help__label">Tristeza e desânimo</span>
+                    <h3 class="help__phrase">Tenho me sentido triste e sem energia</h3>
+                    <p class="help__desc">Um espaço para quando a vida parece pesada, para resgatar sentido e motivação.</p>
+                    <span class="help__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+                </a>
+                <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20gostaria%20de%20apoio%20psicol%C3%B3gico%20na%20gesta%C3%A7%C3%A3o%20ou%20no%20p%C3%B3s-parto." target="_blank" rel="noopener noreferrer" class="help__item fade-in">
+                    <span class="help__label">Gestação e pós-parto</span>
+                    <h3 class="help__phrase">Estou gestante ou acabei de ter um bebê</h3>
+                    <p class="help__desc">Acolhimento emocional na gestação, no parto e no puerpério, com o olhar de quem também é doula.</p>
+                    <span class="help__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+                </a>
+                <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20gostaria%20de%20conversar%20sobre%20uma%20rela%C3%A7%C3%A3o%20que%20me%20faz%20mal." target="_blank" rel="noopener noreferrer" class="help__item fade-in delay-1">
+                    <span class="help__label">Relações abusivas e violência</span>
+                    <h3 class="help__phrase">Vivo ou vivi uma relação que me machuca</h3>
+                    <p class="help__desc">Um espaço seguro para reconhecer a violência, fortalecer a autonomia e reconstruir a confiança em si.</p>
+                    <span class="help__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+                </a>
             </div>
+            <p class="help__note fade-in">Não encontrou o seu caso? Tudo bem. <a href="#contato" class="hero__text-link">Me conte com suas palavras</a>.</p>
         </section>
 
-        <!-- Seção Sobre Mim -->
+        <!-- Seção Sobre Mim (v2: bloco verde + carta assinada) -->
         <section class="about" id="sobre">
             <div class="about__container">
                 <div class="about__image-col fade-in">
@@ -324,40 +263,50 @@
                             <img src="./img/Sabrina 3.jpg" alt="Sabrina Ataliba - Psicóloga Clínica no consultório" class="about__image" width="440" height="550" loading="lazy" decoding="async" />
                         </picture>
                     </div>
-                    <div class="about__badge">
-                        <span>CRP 05/77086 - RJ</span>
-                    </div>
                 </div>
 
-                <div class="about__content fade-in">
-                    <span class="section-tag">Sobre Mim</span>
+                <div class="about__panel fade-in">
+                    <span class="section-tag">Sobre mim</span>
                     <h2 class="section-title">Acolhimento com compromisso ético e humanizado</h2>
                     <p class="about__text">
-                        Olá, me chamo <strong>Sabrina Ataliba</strong>. Acredito profundamente que a psicoterapia é um caminho potente de transformação, permitindo que você compreenda suas emoções e desenvolva recursos para viver com mais autenticidade e leveza.
+                        Olá, me chamo <strong>Sabrina Ataliba</strong>. Sou psicóloga graduada pela Unisuam-RJ e especialista em Neuropsicologia pela Faculdade Iguaçu. Com uma trajetória voltada para o cuidado integral, atuo na intersecção entre a saúde mental, o impacto social e o bem-estar feminino.
                     </p>
                     <p class="about__text">
-                        Minha prática clínica é fundamentada na escuta empática, no respeito à sua singularidade e no sigilo rigoroso estabelecido pelo Código de Ética do Conselho Federal de Psicologia. Cada sessão é pensada para ser o seu refúgio de acolhimento.
+                        Também sou doula pela ESPJV-Fiocruz, unindo o suporte psicológico ao acolhimento humanizado no ciclo gravídico-puerperal.
                     </p>
 
-                    <div class="about__highlights">
-                        <div class="about__highlight-item">
-                            <div class="about__highlight-icon" aria-hidden="true">✦</div>
-                            <div class="about__highlight-text">
-                                <strong>Atendimento Humanizado</strong>
-                                <span>Você no centro do processo terapêutico.</span>
-                            </div>
+                    <dl class="about__facts">
+                        <div class="about__fact">
+                            <dt>Abordagem</dt>
+                            <dd>Humanista, existencial e fenomenológica</dd>
                         </div>
-                        <div class="about__highlight-item">
-                            <div class="about__highlight-icon" aria-hidden="true">✦</div>
-                            <div class="about__highlight-text">
-                                <strong>Flexibilidade & Conforto</strong>
-                                <span>Sessões online de onde você se sentir melhor.</span>
-                            </div>
+                        <div class="about__fact">
+                            <dt>Formação</dt>
+                            <dd>Psicologia · Unisuam-RJ<br>Neuropsicologia · Faculdade Iguaçu<br>Doula · ESPJV-Fiocruz</dd>
+                        </div>
+                    </dl>
+
+                    <div class="about__work">
+                        <div class="about__work-col">
+                            <h3 class="about__work-title">Atualmente</h3>
+                            <ul class="about__work-list">
+                                <li><strong>Atendimento clínico:</strong> psicoterapia individual online e avaliações neuropsicológicas.</li>
+                                <li><strong>Espaço Social e Terapêutico Construir Sonhos Maria Francisca:</strong> atuação como psicóloga e neuropsicóloga.</li>
+                            </ul>
+                        </div>
+                        <div class="about__work-col">
+                            <h3 class="about__work-title">Atuação profissional</h3>
+                            <ul class="about__work-list">
+                                <li><strong>Projeto Semear Brasil:</strong> psicóloga clínica voluntária e parceira.</li>
+                                <li><strong>Empreendedorismo feminino:</strong> fundadora do projeto social Ateliê Dellas, focado no fortalecimento e na autonomia de mulheres.</li>
+                                <li><strong>Produção científica:</strong> autora do artigo <a href="#publicacao" class="about__work-link">“O papel ético-político da psicologia no combate e enfrentamento à violência de gênero”</a>.</li>
+                            </ul>
                         </div>
                     </div>
 
-                    <div>
-                        <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20gostaria%20de%20saber%20mais%20sobre%20sua%20abordagem%20e%20hor%C3%A1rios%20dispon%C3%ADveis." target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+                    <div class="about__sign">
+                        <p class="about__signature">Sabrina Ataliba<small>Psicóloga Clínica · CRP 05/77086 - RJ</small></p>
+                        <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20gostaria%20de%20saber%20mais%20sobre%20sua%20abordagem%20e%20hor%C3%A1rios%20dispon%C3%ADveis." target="_blank" rel="noopener noreferrer" class="btn btn--accent">
                             <span>Conversar com Sabrina</span>
                         </a>
                     </div>
@@ -365,53 +314,114 @@
             </div>
         </section>
 
-        <!-- Seção Como Funciona a Terapia Online -->
+        <!-- Seção Publicação científica (v2) -->
+        <section class="container publication" id="publicacao">
+            <article class="publication__card fade-in">
+                <div class="publication__meta">
+                    <span class="section-tag">Produção científica</span>
+                    <p class="publication__journal">Artigo publicado em abril de 2024<br><em>Contribuciones a las Ciencias Sociales</em>, v. 17, n. 4</p>
+                </div>
+                <div class="publication__body">
+                    <h2 class="publication__title">O papel ético-político da psicologia no combate e enfrentamento à violência de gênero</h2>
+                    <p class="publication__authors">Myriam de Sousa Pereira, Sabrina Mariano Paes Ataliba, Flavia Noro e Hayumy Lima Rocha</p>
+                    <blockquote class="publication__highlight">
+                        A violência de gênero é um problema social complexo, ligado a fatores históricos das relações sociais. O artigo identifica as formas de violência contra a mulher previstas na Lei Maria da Penha, relaciona essa violência à desigualdade de gênero na cultura brasileira e discute o compromisso ético-político da psicologia no seu enfrentamento.
+                    </blockquote>
+                    <div class="publication__actions">
+                        <a href="https://ojs.revistacontribuciones.com/ojs/index.php/clcs/article/view/5561" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+                            <span>Ler o artigo completo</span>
+                        </a>
+                        <a href="https://doi.org/10.55905/revconv.17n.4-147" target="_blank" rel="noopener noreferrer" class="hero__text-link">DOI 10.55905/revconv.17n.4-147</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- Seção Como Funciona a Terapia Online (v2: duas colunas acolhedoras) -->
         <section class="steps-section" id="como-funciona">
             <div class="steps-container">
-                <div class="section-header fade-in">
-                    <span class="section-tag">Passo a Passo</span>
-                    <h2 class="section-title">Como funciona a terapia online?</h2>
-                    <p class="section-subtitle">
-                        Iniciar a psicoterapia é simples, prático e 100% seguro. Veja como acontecem as etapas do seu atendimento:
-                    </p>
+                <div class="steps-layout fade-in">
+                    <div class="steps-intro">
+                        <span class="section-tag">Terapia online</span>
+                        <h2 class="section-title">Começar terapia é um passo grande. Por isso, deixei o caminho simples.</h2>
+                        <p class="section-subtitle">Sem burocracia e sem sair de casa. Você só precisa dar o primeiro oi.</p>
+                        <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20gostaria%20de%20agendar%20uma%20consulta%20de%20terapia%20online." target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+                            <span>Agendar primeira sessão</span>
+                        </a>
+                        <p class="steps-intro__meta">Sessões de 50 minutos · frequência semanal</p>
+                    </div>
+
+                    <ol class="steps-list">
+                        <li class="steps-list__item">
+                            <div class="step-number" aria-hidden="true">1</div>
+                            <div>
+                                <h3 class="step-title">Primeiro contato</h3>
+                                <p class="step-desc">Você me chama no WhatsApp ou pelo formulário. Conversamos sobre o que você está vivendo e combinamos o melhor dia e horário.</p>
+                            </div>
+                        </li>
+                        <li class="steps-list__item">
+                            <div class="step-number" aria-hidden="true">2</div>
+                            <div>
+                                <h3 class="step-title">Sessão por vídeo, com sigilo</h3>
+                                <p class="step-desc">No horário marcado, você entra pelo link exclusivo (Google Meet ou Zoom). Basta um lugar reservado e internet. O que é dito ali fica entre nós.</p>
+                            </div>
+                        </li>
+                        <li class="steps-list__item">
+                            <div class="step-number" aria-hidden="true">3</div>
+                            <div>
+                                <h3 class="step-title">Seu processo, no seu ritmo</h3>
+                                <p class="step-desc">Com encontros semanais ou quinzenais, seguimos juntos num caminho de autoconhecimento, superação de bloqueios e cuidado.</p>
+                            </div>
+                        </li>
+                    </ol>
                 </div>
+            </div>
+        </section>
 
-                <div class="steps-grid">
-                    <div class="step-card fade-in">
-                        <div class="step-number">1</div>
-                        <h3 class="step-title">Primeiro Contato</h3>
-                        <p class="step-desc">
-                            Você entra em contato pelo WhatsApp ou formulário. Conversamos sobre suas necessidades e alinhamos o melhor dia e horário na agenda.
-                        </p>
-                    </div>
+        <!-- Seção Avaliação Neuropsicológica (v2) -->
+        <section class="container assessment" id="avaliacao">
+            <div class="assessment__card fade-in">
+                <div class="assessment__intro">
+                    <span class="section-tag">Avaliação neuropsicológica</span>
+                    <h2 class="section-title">Entender como a mente funciona, para cuidar melhor</h2>
+                    <p class="about__text">A avaliação neuropsicológica investiga funções como atenção, memória, linguagem, raciocínio e organização, por meio de entrevistas, testes padronizados e observação. Os resultados ajudam a compreender dificuldades do dia a dia e a orientar o cuidado com outros profissionais de saúde e educação.</p>
+                    <p class="assessment__meta">Atendimento somente presencial · RJ</p>
+                    <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20a%20avalia%C3%A7%C3%A3o%20neuropsicol%C3%B3gica." target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+                        <span>Saber mais sobre a avaliação</span>
+                    </a>
+                </div>
+                <ol class="assessment__steps">
+                    <li><span class="assessment__num" aria-hidden="true">1</span><div><h3>Entrevista inicial</h3><p>Conversamos sobre as queixas, a história de vida e o que motivou a avaliação.</p></div></li>
+                    <li><span class="assessment__num" aria-hidden="true">2</span><div><h3>Sessões de testagem</h3><p>Aplicação de testes e tarefas, em encontros presenciais. O número de sessões depende de cada caso.</p></div></li>
+                    <li><span class="assessment__num" aria-hidden="true">3</span><div><h3>Devolutiva</h3><p>Apresento os resultados com clareza e as orientações para os próximos passos.</p></div></li>
+                </ol>
+            </div>
+        </section>
 
-                    <div class="step-card fade-in delay-1">
-                        <div class="step-number">2</div>
-                        <h3 class="step-title">Sessão por Vídeo</h3>
-                        <p class="step-desc">
-                            No horário marcado, você acessa o link exclusivo de videochamada (Google Meet ou Zoom). Tudo o que precisa é de um ambiente privado e conexão à internet.
-                        </p>
-                    </div>
-
-                    <div class="step-card fade-in delay-2">
-                        <div class="step-number">3</div>
-                        <h3 class="step-title">Seu Processo Terapêutico</h3>
-                        <p class="step-desc">
-                            Com encontros semanais ou quinzenais, construímos um caminho contínuo de autodescoberta, superação de bloqueios e autocuidado.
-                        </p>
-                    </div>
+        <!-- Faixa Palestras (v2) -->
+        <section class="container talks-teaser">
+            <div class="talks-teaser__inner fade-in">
+                <div>
+                    <h2 class="talks-teaser__title">Também realizo palestras para empresas e escolas</h2>
+                    <p class="talks-teaser__text">Encontros presenciais ou online sobre saúde mental no trabalho, burnout, assédio, ansiedade na adolescência, bullying e mais.</p>
+                </div>
+                <div class="talks-teaser__links">
+                    <a href="palestras.html#empresas" class="btn btn--outline">Para empresas</a>
+                    <a href="palestras.html#escolas" class="btn btn--outline">Para escolas</a>
                 </div>
             </div>
         </section>
 
         <!-- Seção FAQ / Dúvidas Frequentes (Accordion Nativo com <details>/<summary>) -->
-        <section class="container" style="padding-top: var(--space-20); padding-bottom: var(--space-20);" id="faq">
-            <div class="section-header fade-in">
-                <span class="section-tag">Perguntas Frequentes</span>
+        <section class="container faq" id="faq">
+          <div class="faq__layout">
+            <div class="faq__aside fade-in">
+                <span class="section-tag">Perguntas frequentes</span>
                 <h2 class="section-title">Dúvidas comuns sobre a terapia</h2>
-                <p class="section-subtitle">
-                    Transparência em primeiro lugar. Encontre respostas para as perguntas mais frequentes sobre o atendimento.
-                </p>
+                <p>Não encontrou o que procurava? Pode me perguntar diretamente, sem compromisso.</p>
+                <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20tenho%20uma%20d%C3%BAvida%20sobre%20a%20terapia%20online." target="_blank" rel="noopener noreferrer" class="btn btn--outline">
+                    <span>Perguntar no WhatsApp</span>
+                </a>
             </div>
 
             <div class="accordion-list">
@@ -421,7 +431,7 @@
                         <div class="accordion-icon" aria-hidden="true">↓</div>
                     </summary>
                     <div class="accordion-content">
-                        Sim! Inúmeros estudos científicos comprovam que a psicoterapia online tem a mesma eficácia do modelo presencial, com a grande vantagem de economizar tempo de deslocamento e permitir atendimento no conforto e privacidade da sua casa.
+                        Pesquisas indicam que a psicoterapia online alcança resultados equivalentes aos do atendimento presencial. Além disso, você economiza o tempo de deslocamento e é atendido(a) na privacidade da sua casa.
                     </div>
                 </details>
 
@@ -451,7 +461,7 @@
                         <div class="accordion-icon" aria-hidden="true">↓</div>
                     </summary>
                     <div class="accordion-content">
-                        Os atendimentos são realizados na modalidade particular. No entanto, emito recibos e relatórios adequados para que você possa solicitar o <strong>reembolso</strong> junto ao seu plano de saúde (a maioria dos convênios oferece essa cobertura por lei).
+                        Os atendimentos são realizados na modalidade particular. No entanto, emito recibos adequados para que você possa solicitar o <strong>reembolso</strong> junto ao seu plano de saúde (a maioria dos convênios oferece essa cobertura por lei).
                     </div>
                 </details>
 
@@ -464,18 +474,44 @@
                         Para adolescentes menores de idade, a primeira sessão costuma ser realizada junto aos pais ou responsáveis para alinhamento inicial e assinatura do termo de consentimento. Em seguida, as sessões com o jovem mantêm o sigilo ético individual preservado.
                     </div>
                 </details>
+
+                <details class="accordion-item fade-in">
+                    <summary class="accordion-header">
+                        <span>A avaliação neuropsicológica também é online?</span>
+                        <div class="accordion-icon" aria-hidden="true">↓</div>
+                    </summary>
+                    <div class="accordion-content">
+                        Não. A avaliação neuropsicológica é feita somente de forma presencial, porque os testes precisam ser aplicados em um ambiente controlado. A psicoterapia continua sendo online.
+                    </div>
+                </details>
             </div>
+          </div>
         </section>
 
         <!-- Seção de Contato & Formulário Formspree -->
         <section class="contact-section" id="contato">
             <div class="contact-container">
                 <div class="contact-info fade-in">
-                    <span class="section-tag">Fale Conosco</span>
-                    <h2 class="section-title">Envie sua mensagem ou agende uma conversa</h2>
+                    <span class="section-tag">Primeiro passo</span>
+                    <h2 class="section-title">Vamos conversar?</h2>
                     <p class="about__text">
-                        Se tiver qualquer dúvida ou preferir agendar seu horário por e-mail, preencha o formulário ao lado. Você também pode falar diretamente comigo no WhatsApp.
+                        Você não precisa enfrentar tudo sozinho(a). Preencha o formulário ou, se preferir, me chame direto no WhatsApp.
                     </p>
+
+                    <ul class="contact-expect">
+                        <li class="contact-expect__item">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                            <span>Leva menos de 2 minutos para preencher</span>
+                        </li>
+                        <li class="contact-expect__item">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                            <span>Respondo em até 4 horas úteis</span>
+                        </li>
+                        <li class="contact-expect__item">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                            <span>Sessões de 50 minutos, com frequência semanal</span>
+                        </li>
+                    </ul>
 
                     <div class="contact-info__card">
                         <div class="contact-info__list">
@@ -486,7 +522,7 @@
                                     </svg>
                                 </div>
                                 <div>
-                                    <span class="contact-info__label">WhatsApp Oficial</span>
+                                    <span class="contact-info__label">WhatsApp</span>
                                     <div class="contact-info__val">+55 (21) 97744-1165</div>
                                 </div>
                             </div>
@@ -499,7 +535,7 @@
                                     </svg>
                                 </div>
                                 <div>
-                                    <span class="contact-info__label">Registro Profissional</span>
+                                    <span class="contact-info__label">Registro profissional</span>
                                     <div class="contact-info__val">CRP 05/77086 - RJ (e-Psi Ativo)</div>
                                 </div>
                             </div>
@@ -512,12 +548,16 @@
                                     </svg>
                                 </div>
                                 <div>
-                                    <span class="contact-info__label">Horários de Atendimento</span>
-                                    <div class="contact-info__val">Segunda a Sexta: 08h às 20h</div>
+                                    <span class="contact-info__label">Horários de atendimento</span>
+                                    <div class="contact-info__val">Segunda a sexta, 8h às 20h</div>
                                 </div>
                             </div>
                         </div>
                     </div>
+
+                    <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20gostaria%20de%20agendar%20um%20hor%C3%A1rio%20para%20minha%20primeira%20sess%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn btn--primary contact-info__whats">
+                        <span>Prefiro falar pelo WhatsApp</span>
+                    </a>
                 </div>
 
                 <div class="contact-form-card fade-in">
@@ -527,7 +567,7 @@
 
                         <div class="form-row form-row--two">
                             <div class="form-group">
-                                <label for="nome" class="form-label">Nome Completo <span class="required">*</span></label>
+                                <label for="nome" class="form-label">Nome completo <span class="required">*</span></label>
                                 <input type="text" id="nome" name="nome" class="form-input" placeholder="Seu nome" required autocomplete="name" />
                             </div>
 
@@ -544,14 +584,14 @@
                             </div>
 
                             <div class="form-group">
-                                <label for="assunto" class="form-label">Tipo de Atendimento <span class="required">*</span></label>
+                                <label for="assunto" class="form-label">Tipo de atendimento <span class="required">*</span></label>
                                 <select id="assunto" name="assunto" class="form-select" required>
                                     <option value="" disabled selected>Selecione uma opção</option>
-                                    <option value="Terapia para Adultos">Terapia para Adultos</option>
-                                    <option value="Terapia para Adolescentes">Terapia para Adolescentes</option>
+                                    <option value="Terapia para Adultos">Terapia para adultos</option>
+                                    <option value="Terapia para Adolescentes">Terapia para adolescentes</option>
                                     <option value="Ansiedade / Estresse">Ansiedade / Estresse</option>
                                     <option value="Autoestima / Autoconhecimento">Autoestima / Autoconhecimento</option>
-                                    <option value="Outras Dúvidas">Outras Dúvidas</option>
+                                    <option value="Outras Dúvidas">Outras dúvidas</option>
                                 </select>
                             </div>
                         </div>
@@ -570,8 +610,8 @@
 
                         <div id="form-status" class="form-status" aria-live="polite"></div>
 
-                        <button type="submit" class="btn btn--primary btn--lg" style="width: 100%; margin-top: var(--space-2);">
-                            <span>Enviar Mensagem</span>
+                        <button type="submit" class="btn btn--primary btn--lg contact-form__submit">
+                            <span>Enviar mensagem</span>
                             <svg class="btn__icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                 <line x1="22" y1="2" x2="11" y2="13"></line>
                                 <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
@@ -582,20 +622,6 @@
             </div>
         </section>
 
-        <!-- CTA Final -->
-        <section class="cta-section">
-            <div class="cta-container fade-in">
-                <h2 class="cta-title">Dê o primeiro passo em direção ao seu bem-estar emocional</h2>
-                <p class="cta-subtitle">
-                    Você não precisa enfrentar tudo sozinho(a). Agende sua sessão e comece a construir dias com mais leveza, significado e clareza.
-                </p>
-                <div class="cta-actions">
-                    <a href="https://wa.me/5521977441165?text=Ol%C3%A1%20Sabrina%2C%20gostaria%20de%20agendar%20um%20hor%C3%A1rio%20para%20minha%20primeira%20sess%C3%A3o." target="_blank" rel="noopener noreferrer" class="btn btn--accent btn--lg">
-                        <span>Iniciar Terapia no WhatsApp</span>
-                    </a>
-                </div>
-            </div>
-        </section>
     </main>
 
     <!-- Rodapé Ético -->
@@ -611,25 +637,33 @@
                         Psicóloga Clínica especializada em atendimento individual online para adultos e adolescentes de todo o Brasil e exterior.
                     </p>
                     <div>
-                        <span class="footer__crp-badge">CRP 05/77086 - RJ • e-Psi Ativo</span>
+                        <a href="https://cadastro.cfp.org.br/" target="_blank" rel="noopener noreferrer" class="footer__crp-badge" title="Consultar o registro no Cadastro Nacional de Psicólogos (CFP)">CRP 05/77086 - RJ • e-Psi Ativo<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></a>
+                        <p class="footer__verify">Confira meu registro no Cadastro Nacional de Psicólogos do CFP.</p>
+                        <a href="https://www.instagram.com/psi_sabrinaataliba/" target="_blank" rel="noopener noreferrer" class="footer__social">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.75" fill="currentColor" stroke="none"></circle></svg>
+                            @psi_sabrinaataliba
+                        </a>
                     </div>
                 </div>
 
                 <div class="footer__col">
-                    <span class="footer__title">Navegação Rápida</span>
+                    <span class="footer__title">Navegação</span>
                     <ul class="footer__links">
                         <li><a href="#inicio" class="footer__link">Início</a></li>
-                        <li><a href="#especialidades" class="footer__link">Como Posso Ajudar</a></li>
-                        <li><a href="#sobre" class="footer__link">Sobre Mim</a></li>
-                        <li><a href="#como-funciona" class="footer__link">Terapia Online</a></li>
-                        <li><a href="#faq" class="footer__link">Dúvidas Frequentes</a></li>
-                        <li><a href="#contato" class="footer__link">Contato & Agendamento</a></li>
+                        <li><a href="#especialidades" class="footer__link">Como posso ajudar</a></li>
+                        <li><a href="#sobre" class="footer__link">Sobre mim</a></li>
+                        <li><a href="#como-funciona" class="footer__link">Terapia online</a></li>
+                        <li><a href="#avaliacao" class="footer__link">Avaliação neuropsicológica</a></li>
+                        <li><a href="#publicacao" class="footer__link">Produção científica</a></li>
+                        <li><a href="palestras.html" class="footer__link">Palestras para empresas e escolas</a></li>
+                        <li><a href="#faq" class="footer__link">Dúvidas frequentes</a></li>
+                        <li><a href="#contato" class="footer__link">Contato e agendamento</a></li>
                         <li><a href="privacidade.html" class="footer__link">Política de Privacidade</a></li>
                     </ul>
                 </div>
 
                 <div class="footer__col">
-                    <span class="footer__title">Aviso de Emergência</span>
+                    <span class="footer__title">Em caso de emergência</span>
                     <div class="footer__emergency">
                         Este site não oferece atendimento de urgência ou emergência psicológica.<br>
                         Em caso de crise grave, ligue para o <strong>CVV (188)</strong> (gratuito 24h) ou dirija-se à unidade de saúde mais próxima (SAMU <strong>192</strong>).
@@ -639,7 +673,7 @@
 
             <div class="footer__bottom">
                 <p>&copy; <span id="current-year"></span> Sabrina Ataliba Psicologia. Todos os direitos reservados.</p>
-                <p>Desenvolvido com foco em acolhimento, ética e privacidade.</p>
+                <p class="footer__sign">Sabrina Ataliba</p>
             </div>
         </div>
     </footer>
@@ -649,7 +683,7 @@
         <svg class="whatsapp-float__icon" viewBox="0 0 24 24" width="32" height="32" fill="currentColor" aria-hidden="true">
             <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.196 8.196 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24M8.53 7.33c-.16 0-.42.06-.64.3-.22.24-.85.83-.85 2.02 0 1.19.87 2.34.99 2.5.12.16 1.7 2.6 4.12 3.65.58.25 1.02.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.44-.59 1.64-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.47-.29s-1.44-.71-1.66-.79c-.22-.08-.38-.12-.55.12s-.63.79-.77.95c-.14.16-.28.18-.53.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72s-.02-.38.1-.5c.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43s-.55-1.33-.76-1.82c-.2-.48-.41-.42-.56-.43h-.48z"/>
         </svg>
-        <span class="whatsapp-float__tooltip">Agendar Sessão Online</span>
+        <span class="whatsapp-float__tooltip">Agendar sessão online</span>
     </a>
 
     <!-- Scripts da Aplicação com Isolamento Resiliente -->
