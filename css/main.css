@@ -24,6 +24,7 @@
 @import url('./sections/cta.css');
 @import url('./sections/footer.css');
 @import url('./sections/privacy.css');
+@import url('./sections/v2.css');
 
 /* Utilitários */
 @import url('./utilities/animations.css');

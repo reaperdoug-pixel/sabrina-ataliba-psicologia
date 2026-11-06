@@ -5,9 +5,30 @@
 export function initNavigation() {
   const toggleBtn = document.getElementById('nav-toggle');
   const navMenu = document.getElementById('nav-menu');
-  const navLinks = document.querySelectorAll('.header__link');
+  const navLinks = document.querySelectorAll('a.header__link, .header__sublink, .header__social');
+  const dropdownToggles = document.querySelectorAll('.header__dropdown-toggle');
 
   if (!toggleBtn || !navMenu) return;
+
+  // Submenu "Serviços": abre/fecha no clique (desktop abre também no hover via CSS)
+  function closeDropdowns(except) {
+    dropdownToggles.forEach((btn) => {
+      if (btn !== except) btn.setAttribute('aria-expanded', 'false');
+    });
+  }
+
+  dropdownToggles.forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const open = btn.getAttribute('aria-expanded') === 'true';
+      closeDropdowns(btn);
+      btn.setAttribute('aria-expanded', String(!open));
+    });
+  });
+
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.header__dropdown')) closeDropdowns();
+  });
 
   function toggleMenu(forceClose = false) {
     const isExpanded = toggleBtn.getAttribute('aria-expanded') === 'true';
@@ -39,11 +60,13 @@ export function initNavigation() {
   navLinks.forEach((link) => {
     link.addEventListener('click', () => {
       toggleMenu(true);
+      closeDropdowns();
     });
   });
 
   // Fechar menu ao pressionar tecla Escape
   document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeDropdowns();
     if (e.key === 'Escape' && navMenu.classList.contains('is-open')) {
       toggleMenu(true);
       toggleBtn.focus();
