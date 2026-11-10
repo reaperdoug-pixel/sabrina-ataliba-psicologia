@@ -248,3 +248,251 @@
     }
   }
 }
+
+@layer sections {
+  /* ---------- 3. Cards e seções ---------- */
+  /* Ritmo vertical único, mais curto no celular */
+  .help,
+  .about,
+  .steps-section,
+  .faq,
+  .contact-section {
+    padding-top: var(--section-space);
+    padding-bottom: var(--section-space);
+  }
+
+  .hero {
+    padding-bottom: var(--section-space);
+  }
+
+  .publication,
+  .talks-section,
+  .talks-cta-wrap {
+    padding-top: var(--section-space-sm);
+    padding-bottom: var(--section-space-sm);
+  }
+
+  .assessment {
+    padding-top: var(--section-space-sm);
+  }
+
+  /* Um padrão de card: mesmo raio, borda fina, sem sombra */
+  .publication__card,
+  .assessment__card,
+  .steps-layout,
+  .contact-form-card,
+  .about__panel,
+  .talks-cta {
+    border-radius: var(--card-radius);
+    padding: var(--card-pad-lg);
+  }
+
+  .contact-info__card,
+  .talk,
+  .talks-step,
+  .privacy-page__section {
+    border-radius: var(--card-radius);
+    padding: var(--card-pad);
+  }
+
+  .steps-layout {
+    border: 1px solid var(--color-border);
+  }
+
+  .contact-form-card,
+  .contact-info__card,
+  .privacy-page__section,
+  .accordion-item[open],
+  .accordion-item:hover {
+    box-shadow: none;
+  }
+
+  .accordion-item[open] {
+    border-color: rgba(28, 68, 60, 0.3);
+  }
+
+  .hero__image-card,
+  .about__image-frame,
+  .talks-hero__photo,
+  .talks-gallery__item {
+    border-radius: var(--card-radius);
+  }
+
+  /* Hero: moldura em traço atrás da foto */
+  .hero__image-wrapper::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    transform: translate(14px, 14px);
+    border: 1.5px solid var(--color-accent);
+    border-radius: var(--card-radius);
+    pointer-events: none;
+  }
+
+  .hero__image-card {
+    position: relative;
+    box-shadow: none;
+  }
+
+  /* Hero no celular: rosto e nome antes do título */
+  .hero__intro {
+    display: none;
+  }
+
+  @media (max-width: 959px) {
+    .hero {
+      padding-top: calc(var(--header-height) + var(--space-8));
+    }
+
+    .hero__intro {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      margin-bottom: var(--space-5);
+    }
+
+    .hero__avatar {
+      width: 56px;
+      height: 56px;
+      border-radius: var(--radius-full);
+      object-fit: cover;
+    }
+
+    .hero__intro-text {
+      display: flex;
+      flex-direction: column;
+      font-size: var(--font-size-sm);
+      line-height: 1.4;
+      color: var(--color-text-muted);
+    }
+
+    .hero__intro-text strong {
+      font-family: var(--font-heading);
+      font-size: var(--font-size-md);
+      font-weight: 600;
+      color: var(--color-primary);
+    }
+
+    .hero__image-wrapper::before {
+      transform: translate(10px, 10px);
+    }
+  }
+
+  /* "O que te traz aqui?" compacto no celular */
+  @media (max-width: 859px) {
+    .help__header {
+      margin-bottom: var(--space-6);
+    }
+
+    .help__item {
+      padding: var(--space-4) 0;
+      gap: var(--space-1) var(--space-4);
+    }
+
+    .help__phrase {
+      font-size: var(--font-size-lg);
+    }
+
+    .help__arrow {
+      width: 36px;
+      height: 36px;
+      border: 0;
+      background-color: var(--color-primary-subtle);
+    }
+  }
+
+  /* Passos numerados: mesmo desenho, ligados por um traço */
+  .steps-list .step-number,
+  .assessment__num {
+    width: 40px;
+    height: 40px;
+    border: 1.5px solid var(--color-accent);
+    border-radius: var(--radius-full);
+    background-color: transparent;
+    color: var(--color-accent-ink);
+    font-family: var(--font-heading);
+    font-size: var(--font-size-md);
+    font-weight: 500;
+  }
+
+  .steps-list__item,
+  .steps-list__item:first-child,
+  .steps-list__item:last-child {
+    position: relative;
+    padding: 0 0 var(--space-8);
+    border-bottom: 0;
+  }
+
+  .steps-list__item:last-child {
+    padding-bottom: 0;
+  }
+
+  .assessment__steps li {
+    position: relative;
+    grid-template-columns: 40px 1fr;
+  }
+
+  .steps-list__item:not(:last-child)::after,
+  .assessment__steps li:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: 19px;
+    top: 48px;
+    bottom: 8px;
+    width: 1.5px;
+    background-color: var(--color-border);
+  }
+
+  .assessment__steps li:not(:last-child)::after {
+    bottom: -16px;
+  }
+
+  /* Sobre mim: trajetória recolhida no celular */
+  .about__work {
+    border-bottom: 0;
+    padding-bottom: 0;
+    padding-top: var(--space-4);
+  }
+
+  .about__sign {
+    padding-top: var(--space-6);
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+  }
+
+  .about__more-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: var(--tap-min);
+    cursor: pointer;
+    list-style: none;
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    color: var(--color-text-inverse);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-color: rgba(255, 255, 255, 0.45);
+  }
+
+  .about__more-toggle::-webkit-details-marker {
+    display: none;
+  }
+
+  .about__more-toggle svg {
+    transition: transform 160ms var(--ease-out);
+  }
+
+  .about__more[open] .about__more-toggle svg {
+    transform: rotate(180deg);
+  }
+
+  @media (min-width: 900px) {
+    .about__more[open] > .about__more-toggle {
+      display: none;
+    }
+
+    .about__more[open] .about__work {
+      padding-top: 0;
+    }
+  }
+}

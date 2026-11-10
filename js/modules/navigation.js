@@ -10,6 +10,8 @@ export function initNavigation() {
 
   if (!toggleBtn || !navMenu) return;
 
+  const header = toggleBtn.closest('.header');
+
   // Submenu "Serviços": abre/fecha no clique (desktop abre também no hover via CSS)
   function closeDropdowns(except) {
     dropdownToggles.forEach((btn) => {
@@ -33,6 +35,9 @@ export function initNavigation() {
   function toggleMenu(forceClose = false) {
     const isExpanded = toggleBtn.getAttribute('aria-expanded') === 'true';
     const shouldClose = forceClose ? true : isExpanded;
+
+    // Classe no cabeçalho controla o fundo escurecido atrás do menu
+    if (header) header.classList.toggle('is-menu-open', !shouldClose);
 
     if (shouldClose) {
       toggleBtn.classList.remove('is-active');
