@@ -6,7 +6,7 @@
 @layer sections {
   /* ---------- 1. Hero enxuto ---------- */
   .hero__title {
-    max-width: 17ch;
+    max-width: 20ch;
     font-size: var(--font-size-display);
     line-height: 1.1;
   }

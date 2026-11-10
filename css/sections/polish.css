@@ -26,12 +26,12 @@
   .talk__text,
   .talks-step__text,
   .talks-cta__text,
-  .about__work-list li,
-  .about__fact dd {
+  .about__work-list li {
     font-size: var(--font-size-base);
   }
 
   .help__desc,
+  .about__fact dd,
   .talk__goals li,
   .talk__audience {
     font-size: 0.9375rem;
@@ -206,6 +206,10 @@
   .form-textarea {
     min-height: 48px;
     border-color: #948f84;
+  }
+
+  .form-textarea {
+    min-height: 120px;
   }
 
   .form-input::placeholder,

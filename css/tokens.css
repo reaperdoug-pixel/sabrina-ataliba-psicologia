@@ -55,7 +55,7 @@
     --font-size-5xl: 3.75rem;
 
     /* Títulos fluidos: o H1 é sempre maior que os H2 de seção */
-    --font-size-display: clamp(2.25rem, 1.35rem + 3.6vw, 3.5rem);
+    --font-size-display: clamp(2rem, 1.1rem + 3.6vw, 3.5rem);
     --font-size-title: clamp(1.75rem, 1.4rem + 1.5vw, 2.5rem);
 
     /* Terracota escurecido: texto e botões com contraste >= 4.5:1 */
