@@ -77,3 +77,174 @@
     line-height: 1.35;
   }
 }
+
+@layer sections {
+  /* ---------- 2. Botões, toque e contraste ---------- */
+  .btn {
+    min-height: var(--tap-min);
+  }
+
+  .btn--lg {
+    min-height: 52px;
+  }
+
+  /* Terracota escuro: texto branco passa de 3,1:1 para 5,9:1 */
+  .btn--accent {
+    background-color: var(--color-accent-ink);
+  }
+
+  .btn--accent:hover {
+    background-color: var(--color-accent-ink-hover);
+  }
+
+  /* Sobre os painéis verdes o botão de destaque é claro */
+  .about__panel .btn--accent,
+  .talks-cta .btn--accent {
+    background-color: var(--color-bg);
+    color: var(--color-primary-dark);
+  }
+
+  .about__panel .btn--accent:hover,
+  .talks-cta .btn--accent:hover {
+    background-color: #ffffff;
+    color: var(--color-primary-dark);
+  }
+
+  .btn:disabled,
+  .btn[aria-disabled="true"] {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+
+  .text-accent,
+  .form-label .required {
+    color: var(--color-accent-ink);
+  }
+
+  /* Áreas de toque de 44px */
+  .header__toggle {
+    width: var(--tap-min);
+    height: var(--tap-min);
+    padding: 12px 8px;
+    margin-right: -8px;
+  }
+
+  .header__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--tap-min);
+    padding: 0;
+  }
+
+  .header__link::after {
+    bottom: 8px;
+  }
+
+  .header__social {
+    min-width: var(--tap-min);
+    min-height: var(--tap-min);
+    justify-content: center;
+  }
+
+  .header__sublink {
+    display: flex;
+    align-items: center;
+    min-height: var(--tap-min);
+  }
+
+  @media (max-width: 900px) {
+    .header__menu {
+      gap: var(--space-2);
+    }
+
+    .header__social {
+      justify-content: flex-start;
+    }
+  }
+
+  .hero__actions .hero__text-link,
+  .publication__actions .hero__text-link,
+  .talk__cta,
+  .talk__details summary,
+  .footer__social {
+    min-height: var(--tap-min);
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .footer__links {
+    gap: 0;
+  }
+
+  .footer__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+  }
+
+  @media (pointer: coarse) {
+    .footer__link {
+      min-height: var(--tap-min);
+    }
+  }
+
+  .footer__crp-badge {
+    min-height: 36px;
+    padding: var(--space-2) var(--space-4);
+  }
+
+  /* Formulário */
+  .form-checkbox {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .form-input,
+  .form-select,
+  .form-textarea {
+    min-height: 48px;
+    border-color: #948f84;
+  }
+
+  .form-input::placeholder,
+  .form-textarea::placeholder {
+    color: var(--color-text-muted);
+    opacity: 1;
+  }
+
+  /* Ícone do acordeão em SVG */
+  .accordion-icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .accordion-icon svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  /* WhatsApp flutuante menor no celular, com respiro no fim da página */
+  @media (max-width: 600px) {
+    .whatsapp-float {
+      width: 52px;
+      height: 52px;
+      right: var(--space-4);
+      bottom: calc(var(--space-4) + env(safe-area-inset-bottom, 0px));
+    }
+
+    .whatsapp-float__icon {
+      width: 28px;
+      height: 28px;
+    }
+
+    .whatsapp-float__tooltip {
+      display: none;
+    }
+
+    .footer {
+      padding-bottom: calc(var(--space-8) + 68px);
+    }
+  }
+}
