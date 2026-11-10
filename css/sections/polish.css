@@ -496,3 +496,38 @@
     }
   }
 }
+
+@layer sections {
+  /* ---------- 4. Rolagem e navegação ---------- */
+  .header__link.active {
+    color: var(--color-primary);
+  }
+
+  @media (max-width: 900px) {
+    /* Fundo escurecido atrás do menu aberto (classe aplicada pelo JS) */
+    .header::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-color: rgba(18, 45, 40, 0.5);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 200ms var(--ease-out), visibility 200ms;
+      z-index: 999;
+    }
+
+    .header.is-menu-open::before {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .header__nav {
+      height: 100dvh;
+      justify-content: flex-start;
+      gap: var(--space-6);
+      padding-top: calc(var(--header-height) + var(--space-4));
+      overflow-y: auto;
+      overscroll-behavior: contain;
+    }
+  }
+}
