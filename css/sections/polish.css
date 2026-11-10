@@ -1,0 +1,79 @@
+/* ==========================================================================
+   Polimento de design (v3)
+   Hierarquia, legibilidade, toque, cards, rolagem e navegação.
+   Carregado depois de v2.css dentro de @layer sections.
+   ========================================================================== */
+
+@layer sections {
+  /* ---------- 1. Letras e hierarquia ---------- */
+  h1, h2, h3, h4 {
+    font-weight: 500;
+  }
+
+  .section-subtitle {
+    max-width: 60ch;
+  }
+
+  .about__text,
+  .publication__highlight {
+    max-width: 64ch;
+  }
+
+  /* Corpo de leitura em 16px */
+  .accordion-content,
+  .step-desc,
+  .assessment__steps p,
+  .talk__text,
+  .talks-step__text,
+  .talks-cta__text,
+  .about__work-list li,
+  .about__fact dd {
+    font-size: var(--font-size-base);
+  }
+
+  .help__desc,
+  .talk__goals li,
+  .talk__audience {
+    font-size: 0.9375rem;
+  }
+
+  /* Texto de apoio nunca abaixo de 14px */
+  .footer__link,
+  .footer__bio,
+  .footer__emergency,
+  .footer__verify,
+  .footer__bottom,
+  .form-label,
+  .form-checkbox-label,
+  .help__label,
+  .about__fact dt,
+  .about__work-title,
+  .contact-info__label,
+  .whatsapp-float__tooltip {
+    font-size: var(--font-size-sm);
+  }
+
+  .contact-info__val {
+    font-size: var(--font-size-base);
+  }
+
+  .footer__crp-badge {
+    font-size: var(--font-size-xs);
+  }
+
+  .footer__bio {
+    max-width: 36ch;
+  }
+
+  /* 16px nos campos evita o zoom automático do iOS ao focar */
+  .form-input,
+  .form-select,
+  .form-textarea {
+    font-size: var(--font-size-base);
+  }
+
+  .accordion-header {
+    font-weight: 500;
+    line-height: 1.35;
+  }
+}

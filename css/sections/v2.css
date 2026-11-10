@@ -6,9 +6,13 @@
 @layer sections {
   /* ---------- 1. Hero enxuto ---------- */
   .hero__title {
-    max-width: 18ch;
-    font-size: clamp(2.125rem, 3.8vw, 3rem);
-    line-height: 1.12;
+    max-width: 17ch;
+    font-size: var(--font-size-display);
+    line-height: 1.1;
+  }
+
+  .hero__title .text-accent {
+    color: var(--color-accent-ink);
   }
 
   .hero__actions {
@@ -415,8 +419,6 @@
 
 @layer sections {
   :root {
-    /* Terracota escurecido para texto sobre o creme (contraste >= 4.5:1) */
-    --color-accent-ink: #9c4f37;
     --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   }
 
@@ -936,7 +938,6 @@
   .talks-section {
     padding-top: var(--space-16);
     padding-bottom: var(--space-16);
-    scroll-margin-top: var(--header-height);
   }
 
   .talks-section--alt {
@@ -1166,7 +1167,6 @@
   .assessment {
     padding-top: var(--space-16);
     padding-bottom: var(--space-4);
-    scroll-margin-top: var(--header-height);
   }
 
   .assessment__card {
