@@ -389,7 +389,7 @@
     }
 
     .help__item {
-      padding: var(--space-4) 0;
+      padding: var(--space-4) var(--space-2);
       gap: var(--space-1) var(--space-4);
     }
 
