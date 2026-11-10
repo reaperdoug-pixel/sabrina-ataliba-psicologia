@@ -53,8 +53,5 @@
       transform: none !important;
     }
 
-    .whatsapp-float::before {
-      animation: none !important;
-    }
   }
 }

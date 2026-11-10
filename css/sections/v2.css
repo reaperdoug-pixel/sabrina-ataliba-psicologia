@@ -443,11 +443,6 @@
     transition: background-color 160ms var(--ease-out), transform 160ms var(--ease-out);
   }
 
-  .whatsapp-float::before {
-    content: none;
-    animation: none;
-  }
-
   .whatsapp-float:hover {
     transform: none;
     background-color: #1fb758;

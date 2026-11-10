@@ -535,3 +535,25 @@
     }
   }
 }
+
+@layer sections {
+  /* ---------- 5. Página de privacidade ---------- */
+  /* .container (camada utilities) anulava a largura de leitura da página */
+  .privacy-page__content > * {
+    max-width: 780px;
+  }
+}
+
+@layer sections {
+  .privacy-page__intro,
+  .privacy-page__section p,
+  .privacy-page__section li {
+    max-width: 58ch;
+  }
+}
+
+@layer sections {
+  .privacy-page__intro {
+    max-width: 48ch;
+  }
+}

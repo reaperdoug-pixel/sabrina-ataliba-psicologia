@@ -44,11 +44,11 @@
     margin-bottom: var(--space-3);
   }
 
-  h1, h2, h3 {
+  h1, h2, h3, h4 {
     text-wrap: balance;
   }
 
-  p {
+  p, li, dd, blockquote {
     text-wrap: pretty;
   }
 

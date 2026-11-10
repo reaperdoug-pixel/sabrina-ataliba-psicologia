@@ -254,11 +254,11 @@
     margin-bottom: var(--space-3);
   }
 
-  h1, h2, h3 {
+  h1, h2, h3, h4 {
     text-wrap: balance;
   }
 
-  p {
+  p, li, dd, blockquote {
     text-wrap: pretty;
   }
 
@@ -783,7 +783,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
     z-index: 999;
     transition: all var(--transition-base);
     text-decoration: none;
@@ -791,7 +791,7 @@
 
   .whatsapp-float:hover {
     transform: scale(1.08) translateY(-2px);
-    box-shadow: 0 12px 30px rgba(37, 211, 102, 0.55);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
     color: #ffffff;
   }
 
@@ -803,35 +803,6 @@
     width: 32px;
     height: 32px;
     fill: currentColor;
-  }
-
-  /* Efeito de pulso discreto */
-  .whatsapp-float::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    border-radius: var(--radius-full);
-    background-color: #25d366;
-    z-index: -1;
-    animation: whatsappPulse 2.5s infinite;
-  }
-
-  @keyframes whatsappPulse {
-    0% {
-      transform: scale(1);
-      opacity: 0.8;
-    }
-    70% {
-      transform: scale(1.4);
-      opacity: 0;
-    }
-    100% {
-      transform: scale(1.4);
-      opacity: 0;
-    }
   }
 
   /* Tooltip Flutuante no Desktop */
@@ -1135,42 +1106,6 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-  }
-
-  /* Badge */
-  .badge {
-    display: inline-flex;
-    align-items: center;
-    gap: var(--space-2);
-    background-color: var(--color-surface);
-    border: 1px solid var(--color-border);
-    padding: var(--space-1) var(--space-4);
-    border-radius: var(--radius-full);
-    font-size: var(--font-size-xs);
-    font-weight: 600;
-    color: var(--color-primary);
-    box-shadow: var(--shadow-sm);
-    margin-bottom: var(--space-6);
-  }
-
-  .badge__dot {
-    width: 8px;
-    height: 8px;
-    background-color: #25d366;
-    border-radius: var(--radius-full);
-    animation: badgePulse 2s infinite;
-  }
-
-  @keyframes badgePulse {
-    0% {
-      box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5);
-    }
-    70% {
-      box-shadow: 0 0 0 6px rgba(37, 211, 102, 0);
-    }
-    100% {
-      box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
-    }
   }
 
   .hero__title {
@@ -2210,11 +2145,6 @@
   .whatsapp-float {
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
     transition: background-color 160ms var(--ease-out), transform 160ms var(--ease-out);
-  }
-
-  .whatsapp-float::before {
-    content: none;
-    animation: none;
   }
 
   .whatsapp-float:hover {
@@ -3772,6 +3702,28 @@
   }
 }
 
+@layer sections {
+  /* ---------- 5. Página de privacidade ---------- */
+  /* .container (camada utilities) anulava a largura de leitura da página */
+  .privacy-page__content > * {
+    max-width: 780px;
+  }
+}
+
+@layer sections {
+  .privacy-page__intro,
+  .privacy-page__section p,
+  .privacy-page__section li {
+    max-width: 58ch;
+  }
+}
+
+@layer sections {
+  .privacy-page__intro {
+    max-width: 48ch;
+  }
+}
+
 /* --- css/utilities/animations.css --- */
 /* ==========================================================================
    Animations & Motion Accessibility
@@ -3828,9 +3780,6 @@
       transform: none !important;
     }
 
-    .whatsapp-float::before {
-      animation: none !important;
-    }
   }
 }
 
