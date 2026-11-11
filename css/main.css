@@ -25,6 +25,7 @@
 @import url('./sections/footer.css');
 @import url('./sections/privacy.css');
 @import url('./sections/v2.css');
+@import url('./sections/polish.css');
 
 /* Utilitários */
 @import url('./utilities/animations.css');

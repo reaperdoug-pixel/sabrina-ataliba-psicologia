@@ -23,6 +23,20 @@
   .delay-4 { transition-delay: 400ms; }
   .delay-5 { transition-delay: 500ms; }
 
+  /* Entrada escalonada automática em listas */
+  .accordion-list > .fade-in:nth-child(2),
+  .talks-steps > .fade-in:nth-child(2),
+  .talks-grid > .fade-in:nth-child(2) { transition-delay: 60ms; }
+  .accordion-list > .fade-in:nth-child(3),
+  .talks-steps > .fade-in:nth-child(3),
+  .talks-grid > .fade-in:nth-child(3) { transition-delay: 120ms; }
+  .accordion-list > .fade-in:nth-child(4),
+  .talks-steps > .fade-in:nth-child(4),
+  .talks-grid > .fade-in:nth-child(4) { transition-delay: 180ms; }
+  .accordion-list > .fade-in:nth-child(5),
+  .talks-grid > .fade-in:nth-child(5) { transition-delay: 240ms; }
+  .accordion-list > .fade-in:nth-child(6) { transition-delay: 300ms; }
+
   /* WCAG 2.1 AA: Respeito a usuários com sensibilidade vestibular / vertigem */
   @media (prefers-reduced-motion: reduce) {
     *,
@@ -39,8 +53,5 @@
       transform: none !important;
     }
 
-    .whatsapp-float::before {
-      animation: none !important;
-    }
   }
 }

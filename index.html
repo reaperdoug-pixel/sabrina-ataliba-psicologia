@@ -16,7 +16,9 @@
     <meta property="og:description" content="Atendimento psicológico acolhedor e humanizado para adultos e adolescentes de onde você estiver.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.sabrinaatalibapsicologa.com.br/">
-    <meta property="og:image" content="https://www.sabrinaatalibapsicologa.com.br/img/Sabrina.webp">
+    <meta property="og:image" content="https://www.sabrinaatalibapsicologa.com.br/img/og-home.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Psicóloga Sabrina Ataliba em seu consultório online">
     <meta property="og:locale" content="pt_BR">
 
@@ -24,12 +26,15 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Sabrina Ataliba | Psicóloga Clínica Online">
     <meta name="twitter:description" content="Psicoterapia online para adultos e adolescentes. Cuidado emocional com ética e acolhimento.">
-    <meta name="twitter:image" content="https://www.sabrinaatalibapsicologa.com.br/img/Sabrina.webp">
+    <meta name="twitter:image" content="https://www.sabrinaatalibapsicologa.com.br/img/og-home.jpg">
     <meta name="twitter:image:alt" content="Psicóloga Sabrina Ataliba em seu consultório online">
 
     <!-- Preload da Imagem Hero LCP -->
-    <link rel="preload" as="image" href="./img/Sabrina.webp" type="image/webp" fetchpriority="high">
+    <link rel="preload" as="image" href="./img/Sabrina-720.webp" imagesrcset="./img/Sabrina-480.webp 480w, ./img/Sabrina-720.webp 720w, ./img/Sabrina-960.webp 960w" imagesizes="(min-width: 488px) 440px, calc(100vw - 48px)" type="image/webp" fetchpriority="high">
     <link rel="icon" href="./img/Psy.svg" type="image/svg+xml">
+    <link rel="icon" href="./img/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="./img/apple-touch-icon.png">
+    <meta name="theme-color" content="#faf9f6">
 
     <!-- Google Fonts: Lora (Títulos Humanistas) & Plus Jakarta Sans (Interface & Leitura) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -158,6 +163,10 @@
         <section class="hero" id="inicio">
             <div class="hero__container">
                 <div class="hero__content">
+                    <div class="hero__intro fade-in">
+                        <img src="./img/Sabrina-avatar.webp" alt="" class="hero__avatar" width="56" height="56" decoding="async" />
+                        <p class="hero__intro-text"><strong>Sabrina Ataliba</strong><span>Psicóloga clínica · CRP 05/77086</span></p>
+                    </div>
                     <h1 class="hero__title fade-in">
                         Psicoterapia online com <span class="text-accent">escuta humanista</span>, para adultos e adolescentes
                     </h1>
@@ -182,7 +191,7 @@
                 <div class="hero__image-wrapper fade-in">
                     <div class="hero__image-card">
                         <picture>
-                            <source srcset="./img/Sabrina.webp" type="image/webp">
+                            <source srcset="./img/Sabrina-480.webp 480w, ./img/Sabrina-720.webp 720w, ./img/Sabrina-960.webp 960w" sizes="(min-width: 488px) 440px, calc(100vw - 48px)" type="image/webp">
                             <img src="./img/Sabrina 1.png" alt="Foto da Psicóloga Sabrina Ataliba no consultório online" class="hero__photo" width="480" height="560" fetchpriority="high" loading="eager" decoding="async" />
                         </picture>
                     </div>
@@ -259,7 +268,7 @@
                 <div class="about__image-col fade-in">
                     <div class="about__image-frame">
                         <picture>
-                            <source srcset="./img/Sabrina-sobre.webp" type="image/webp">
+                            <source srcset="./img/Sabrina-sobre-480.webp 480w, ./img/Sabrina-sobre-720.webp 720w, ./img/Sabrina-sobre-960.webp 960w" sizes="(min-width: 960px) 40vw, calc(100vw - 48px)" type="image/webp">
                             <img src="./img/Sabrina 3.jpg" alt="Sabrina Ataliba - Psicóloga Clínica no consultório" class="about__image" width="440" height="550" loading="lazy" decoding="async" />
                         </picture>
                     </div>
@@ -286,6 +295,11 @@
                         </div>
                     </dl>
 
+                    <details class="about__more">
+                    <summary class="about__more-toggle">
+                        <span>Ver trajetória e atuação</span>
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </summary>
                     <div class="about__work">
                         <div class="about__work-col">
                             <h3 class="about__work-title">Atualmente</h3>
@@ -303,6 +317,7 @@
                             </ul>
                         </div>
                     </div>
+                    </details>
 
                     <div class="about__sign">
                         <p class="about__signature">Sabrina Ataliba<small>Psicóloga Clínica · CRP 05/77086 - RJ</small></p>
@@ -428,7 +443,7 @@
                 <details class="accordion-item fade-in">
                     <summary class="accordion-header">
                         <span>A terapia online tem a mesma eficácia da presencial?</span>
-                        <div class="accordion-icon" aria-hidden="true">↓</div>
+                        <div class="accordion-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
                     </summary>
                     <div class="accordion-content">
                         Pesquisas indicam que a psicoterapia online alcança resultados equivalentes aos do atendimento presencial. Além disso, você economiza o tempo de deslocamento e é atendido(a) na privacidade da sua casa.
@@ -438,7 +453,7 @@
                 <details class="accordion-item fade-in">
                     <summary class="accordion-header">
                         <span>Como é garantido o sigilo das sessões online?</span>
-                        <div class="accordion-icon" aria-hidden="true">↓</div>
+                        <div class="accordion-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
                     </summary>
                     <div class="accordion-content">
                         O sigilo profissional é protegido por lei e pelo Código de Ética do Psicólogo. As sessões são conduzidas em plataformas adequadas ao atendimento online, e você recebe orientações para participar de um ambiente privado e seguro.
@@ -448,7 +463,7 @@
                 <details class="accordion-item fade-in">
                     <summary class="accordion-header">
                         <span>Qual a duração e a frequência das sessões?</span>
-                        <div class="accordion-icon" aria-hidden="true">↓</div>
+                        <div class="accordion-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
                     </summary>
                     <div class="accordion-content">
                         Cada sessão individual tem a duração de 50 minutos. A frequência padrão recomendada é semanal, o que garante a continuidade e a consistência no avanço do processo terapêutico.
@@ -458,7 +473,7 @@
                 <details class="accordion-item fade-in">
                     <summary class="accordion-header">
                         <span>Você atende por plano de saúde / convênio?</span>
-                        <div class="accordion-icon" aria-hidden="true">↓</div>
+                        <div class="accordion-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
                     </summary>
                     <div class="accordion-content">
                         Os atendimentos são realizados na modalidade particular. No entanto, emito recibos adequados para que você possa solicitar o <strong>reembolso</strong> junto ao seu plano de saúde (a maioria dos convênios oferece essa cobertura por lei).
@@ -468,7 +483,7 @@
                 <details class="accordion-item fade-in">
                     <summary class="accordion-header">
                         <span>Como funciona o atendimento de adolescentes?</span>
-                        <div class="accordion-icon" aria-hidden="true">↓</div>
+                        <div class="accordion-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
                     </summary>
                     <div class="accordion-content">
                         Para adolescentes menores de idade, a primeira sessão costuma ser realizada junto aos pais ou responsáveis para alinhamento inicial e assinatura do termo de consentimento. Em seguida, as sessões com o jovem mantêm o sigilo ético individual preservado.
@@ -478,7 +493,7 @@
                 <details class="accordion-item fade-in">
                     <summary class="accordion-header">
                         <span>A avaliação neuropsicológica também é online?</span>
-                        <div class="accordion-icon" aria-hidden="true">↓</div>
+                        <div class="accordion-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
                     </summary>
                     <div class="accordion-content">
                         Não. A avaliação neuropsicológica é feita somente de forma presencial, porque os testes precisam ser aplicados em um ambiente controlado. A psicoterapia continua sendo online.

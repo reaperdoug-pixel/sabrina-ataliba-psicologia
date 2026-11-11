@@ -6,9 +6,13 @@
 @layer sections {
   /* ---------- 1. Hero enxuto ---------- */
   .hero__title {
-    max-width: 18ch;
-    font-size: clamp(2.125rem, 3.8vw, 3rem);
-    line-height: 1.12;
+    max-width: 20ch;
+    font-size: var(--font-size-display);
+    line-height: 1.1;
+  }
+
+  .hero__title .text-accent {
+    color: var(--color-accent-ink);
   }
 
   .hero__actions {
@@ -415,8 +419,6 @@
 
 @layer sections {
   :root {
-    /* Terracota escurecido para texto sobre o creme (contraste >= 4.5:1) */
-    --color-accent-ink: #9c4f37;
     --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   }
 
@@ -439,11 +441,6 @@
   .whatsapp-float {
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
     transition: background-color 160ms var(--ease-out), transform 160ms var(--ease-out);
-  }
-
-  .whatsapp-float::before {
-    content: none;
-    animation: none;
   }
 
   .whatsapp-float:hover {
@@ -936,7 +933,6 @@
   .talks-section {
     padding-top: var(--space-16);
     padding-bottom: var(--space-16);
-    scroll-margin-top: var(--header-height);
   }
 
   .talks-section--alt {
@@ -1166,7 +1162,6 @@
   .assessment {
     padding-top: var(--space-16);
     padding-bottom: var(--space-4);
-    scroll-margin-top: var(--header-height);
   }
 
   .assessment__card {

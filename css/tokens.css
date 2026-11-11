@@ -43,7 +43,7 @@
     --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
 
     /* Escala Tipográfica Fluida */
-    --font-size-xs: 0.75rem;
+    --font-size-xs: 0.8125rem;
     --font-size-sm: 0.875rem;
     --font-size-base: 1rem;
     --font-size-md: 1.125rem;
@@ -53,6 +53,22 @@
     --font-size-3xl: 2.25rem;
     --font-size-4xl: 3rem;
     --font-size-5xl: 3.75rem;
+
+    /* Títulos fluidos: o H1 é sempre maior que os H2 de seção */
+    --font-size-display: clamp(2rem, 1.1rem + 3.6vw, 3.5rem);
+    --font-size-title: clamp(1.75rem, 1.4rem + 1.5vw, 2.5rem);
+
+    /* Terracota escurecido: texto e botões com contraste >= 4.5:1 */
+    --color-accent-ink: #9c4f37;
+    --color-accent-ink-hover: #84402b;
+
+    /* Ritmo vertical das seções e padrão único de card */
+    --section-space: clamp(3.5rem, 2.25rem + 5vw, 5rem);
+    --section-space-sm: clamp(2.5rem, 1.75rem + 3vw, 4rem);
+    --card-radius: var(--radius-xl);
+    --card-pad: var(--space-6);
+    --card-pad-lg: clamp(1.5rem, 0.75rem + 3.2vw, 3rem);
+    --tap-min: 44px;
 
     /* Espaçamentos */
     --space-1: 0.25rem;

@@ -1,0 +1,559 @@
+/* ==========================================================================
+   Polimento de design (v3)
+   Hierarquia, legibilidade, toque, cards, rolagem e navegação.
+   Carregado depois de v2.css dentro de @layer sections.
+   ========================================================================== */
+
+@layer sections {
+  /* ---------- 1. Letras e hierarquia ---------- */
+  h1, h2, h3, h4 {
+    font-weight: 500;
+  }
+
+  .section-subtitle {
+    max-width: 60ch;
+  }
+
+  .about__text,
+  .publication__highlight {
+    max-width: 64ch;
+  }
+
+  /* Corpo de leitura em 16px */
+  .accordion-content,
+  .step-desc,
+  .assessment__steps p,
+  .talk__text,
+  .talks-step__text,
+  .talks-cta__text,
+  .about__work-list li {
+    font-size: var(--font-size-base);
+  }
+
+  .help__desc,
+  .about__fact dd,
+  .talk__goals li,
+  .talk__audience {
+    font-size: 0.9375rem;
+  }
+
+  /* Texto de apoio nunca abaixo de 14px */
+  .footer__link,
+  .footer__bio,
+  .footer__emergency,
+  .footer__verify,
+  .footer__bottom,
+  .form-label,
+  .form-checkbox-label,
+  .help__label,
+  .about__fact dt,
+  .about__work-title,
+  .contact-info__label,
+  .whatsapp-float__tooltip {
+    font-size: var(--font-size-sm);
+  }
+
+  .contact-info__val {
+    font-size: var(--font-size-base);
+  }
+
+  .footer__crp-badge {
+    font-size: var(--font-size-xs);
+  }
+
+  .footer__bio {
+    max-width: 36ch;
+  }
+
+  /* 16px nos campos evita o zoom automático do iOS ao focar */
+  .form-input,
+  .form-select,
+  .form-textarea {
+    font-size: var(--font-size-base);
+  }
+
+  .accordion-header {
+    font-weight: 500;
+    line-height: 1.35;
+  }
+}
+
+@layer sections {
+  /* ---------- 2. Botões, toque e contraste ---------- */
+  .btn {
+    min-height: var(--tap-min);
+  }
+
+  .btn--lg {
+    min-height: 52px;
+  }
+
+  /* Terracota escuro: texto branco passa de 3,1:1 para 5,9:1 */
+  .btn--accent {
+    background-color: var(--color-accent-ink);
+  }
+
+  .btn--accent:hover {
+    background-color: var(--color-accent-ink-hover);
+  }
+
+  /* Sobre os painéis verdes o botão de destaque é claro */
+  .about__panel .btn--accent,
+  .talks-cta .btn--accent {
+    background-color: var(--color-bg);
+    color: var(--color-primary-dark);
+  }
+
+  .about__panel .btn--accent:hover,
+  .talks-cta .btn--accent:hover {
+    background-color: #ffffff;
+    color: var(--color-primary-dark);
+  }
+
+  .btn:disabled,
+  .btn[aria-disabled="true"] {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+
+  .text-accent,
+  .form-label .required {
+    color: var(--color-accent-ink);
+  }
+
+  /* Áreas de toque de 44px */
+  .header__toggle {
+    width: var(--tap-min);
+    height: var(--tap-min);
+    padding: 12px 8px;
+    margin-right: -8px;
+  }
+
+  .header__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--tap-min);
+    padding: 0;
+  }
+
+  .header__link::after {
+    bottom: 8px;
+  }
+
+  .header__social {
+    min-width: var(--tap-min);
+    min-height: var(--tap-min);
+    justify-content: center;
+  }
+
+  .header__sublink {
+    display: flex;
+    align-items: center;
+    min-height: var(--tap-min);
+  }
+
+  @media (max-width: 900px) {
+    .header__menu {
+      gap: var(--space-2);
+    }
+
+    .header__social {
+      justify-content: flex-start;
+    }
+  }
+
+  .hero__actions .hero__text-link,
+  .publication__actions .hero__text-link,
+  .talk__cta,
+  .talk__details summary,
+  .footer__social {
+    min-height: var(--tap-min);
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .footer__links {
+    gap: 0;
+  }
+
+  .footer__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+  }
+
+  @media (pointer: coarse) {
+    .footer__link {
+      min-height: var(--tap-min);
+    }
+  }
+
+  .footer__crp-badge {
+    min-height: 36px;
+    padding: var(--space-2) var(--space-4);
+  }
+
+  /* Formulário */
+  .form-checkbox {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .form-input,
+  .form-select,
+  .form-textarea {
+    min-height: 48px;
+    border-color: #948f84;
+  }
+
+  .form-textarea {
+    min-height: 120px;
+  }
+
+  .form-input::placeholder,
+  .form-textarea::placeholder {
+    color: var(--color-text-muted);
+    opacity: 1;
+  }
+
+  /* Ícone do acordeão em SVG */
+  .accordion-icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .accordion-icon svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  /* WhatsApp flutuante menor no celular, com respiro no fim da página */
+  @media (max-width: 600px) {
+    .whatsapp-float {
+      width: 52px;
+      height: 52px;
+      right: var(--space-4);
+      bottom: calc(var(--space-4) + env(safe-area-inset-bottom, 0px));
+    }
+
+    .whatsapp-float__icon {
+      width: 28px;
+      height: 28px;
+    }
+
+    .whatsapp-float__tooltip {
+      display: none;
+    }
+
+    .footer {
+      padding-bottom: calc(var(--space-8) + 68px);
+    }
+  }
+}
+
+@layer sections {
+  /* ---------- 3. Cards e seções ---------- */
+  /* Ritmo vertical único, mais curto no celular */
+  .help,
+  .about,
+  .steps-section,
+  .faq,
+  .contact-section {
+    padding-top: var(--section-space);
+    padding-bottom: var(--section-space);
+  }
+
+  .hero {
+    padding-bottom: var(--section-space);
+  }
+
+  .publication,
+  .talks-section,
+  .talks-cta-wrap {
+    padding-top: var(--section-space-sm);
+    padding-bottom: var(--section-space-sm);
+  }
+
+  .assessment {
+    padding-top: var(--section-space-sm);
+  }
+
+  /* Um padrão de card: mesmo raio, borda fina, sem sombra */
+  .publication__card,
+  .assessment__card,
+  .steps-layout,
+  .contact-form-card,
+  .about__panel,
+  .talks-cta {
+    border-radius: var(--card-radius);
+    padding: var(--card-pad-lg);
+  }
+
+  .contact-info__card,
+  .talk,
+  .talks-step,
+  .privacy-page__section {
+    border-radius: var(--card-radius);
+    padding: var(--card-pad);
+  }
+
+  .steps-layout {
+    border: 1px solid var(--color-border);
+  }
+
+  .contact-form-card,
+  .contact-info__card,
+  .privacy-page__section,
+  .accordion-item[open],
+  .accordion-item:hover {
+    box-shadow: none;
+  }
+
+  .accordion-item[open] {
+    border-color: rgba(28, 68, 60, 0.3);
+  }
+
+  .hero__image-card,
+  .about__image-frame,
+  .talks-hero__photo,
+  .talks-gallery__item {
+    border-radius: var(--card-radius);
+  }
+
+  /* Hero: moldura em traço atrás da foto */
+  .hero__image-wrapper::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    transform: translate(14px, 14px);
+    border: 1.5px solid var(--color-accent);
+    border-radius: var(--card-radius);
+    pointer-events: none;
+  }
+
+  .hero__image-card {
+    position: relative;
+    box-shadow: none;
+  }
+
+  /* Hero no celular: rosto e nome antes do título */
+  .hero__intro {
+    display: none;
+  }
+
+  @media (max-width: 959px) {
+    .hero {
+      padding-top: calc(var(--header-height) + var(--space-8));
+    }
+
+    .hero__intro {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      margin-bottom: var(--space-5);
+    }
+
+    .hero__avatar {
+      width: 56px;
+      height: 56px;
+      border-radius: var(--radius-full);
+      object-fit: cover;
+    }
+
+    .hero__intro-text {
+      display: flex;
+      flex-direction: column;
+      font-size: var(--font-size-sm);
+      line-height: 1.4;
+      color: var(--color-text-muted);
+    }
+
+    .hero__intro-text strong {
+      font-family: var(--font-heading);
+      font-size: var(--font-size-md);
+      font-weight: 600;
+      color: var(--color-primary);
+    }
+
+    .hero__image-wrapper::before {
+      transform: translate(10px, 10px);
+    }
+  }
+
+  /* "O que te traz aqui?" compacto no celular */
+  @media (max-width: 859px) {
+    .help__header {
+      margin-bottom: var(--space-6);
+    }
+
+    .help__item {
+      padding: var(--space-4) var(--space-2);
+      gap: var(--space-1) var(--space-4);
+    }
+
+    .help__phrase {
+      font-size: var(--font-size-lg);
+    }
+
+    .help__arrow {
+      width: 36px;
+      height: 36px;
+      border: 0;
+      background-color: var(--color-primary-subtle);
+    }
+  }
+
+  /* Passos numerados: mesmo desenho, ligados por um traço */
+  .steps-list .step-number,
+  .assessment__num {
+    width: 40px;
+    height: 40px;
+    border: 1.5px solid var(--color-accent);
+    border-radius: var(--radius-full);
+    background-color: transparent;
+    color: var(--color-accent-ink);
+    font-family: var(--font-heading);
+    font-size: var(--font-size-md);
+    font-weight: 500;
+  }
+
+  .steps-list__item,
+  .steps-list__item:first-child,
+  .steps-list__item:last-child {
+    position: relative;
+    padding: 0 0 var(--space-8);
+    border-bottom: 0;
+  }
+
+  .steps-list__item:last-child {
+    padding-bottom: 0;
+  }
+
+  .assessment__steps li {
+    position: relative;
+    grid-template-columns: 40px 1fr;
+  }
+
+  .steps-list__item:not(:last-child)::after,
+  .assessment__steps li:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: 19px;
+    top: 48px;
+    bottom: 8px;
+    width: 1.5px;
+    background-color: var(--color-border);
+  }
+
+  .assessment__steps li:not(:last-child)::after {
+    bottom: -16px;
+  }
+
+  /* Sobre mim: trajetória recolhida no celular */
+  .about__work {
+    border-bottom: 0;
+    padding-bottom: 0;
+    padding-top: var(--space-4);
+  }
+
+  .about__sign {
+    padding-top: var(--space-6);
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+  }
+
+  .about__more-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: var(--tap-min);
+    cursor: pointer;
+    list-style: none;
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    color: var(--color-text-inverse);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-color: rgba(255, 255, 255, 0.45);
+  }
+
+  .about__more-toggle::-webkit-details-marker {
+    display: none;
+  }
+
+  .about__more-toggle svg {
+    transition: transform 160ms var(--ease-out);
+  }
+
+  .about__more[open] .about__more-toggle svg {
+    transform: rotate(180deg);
+  }
+
+  @media (min-width: 900px) {
+    .about__more[open] > .about__more-toggle {
+      display: none;
+    }
+
+    .about__more[open] .about__work {
+      padding-top: 0;
+    }
+  }
+}
+
+@layer sections {
+  /* ---------- 4. Rolagem e navegação ---------- */
+  .header__link.active {
+    color: var(--color-primary);
+  }
+
+  @media (max-width: 900px) {
+    /* Fundo escurecido atrás do menu aberto (classe aplicada pelo JS) */
+    .header::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-color: rgba(18, 45, 40, 0.5);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 200ms var(--ease-out), visibility 200ms;
+      z-index: 999;
+    }
+
+    .header.is-menu-open::before {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .header__nav {
+      height: 100dvh;
+      justify-content: flex-start;
+      gap: var(--space-6);
+      padding-top: calc(var(--header-height) + var(--space-4));
+      overflow-y: auto;
+      overscroll-behavior: contain;
+    }
+  }
+}
+
+@layer sections {
+  /* ---------- 5. Página de privacidade ---------- */
+  /* .container (camada utilities) anulava a largura de leitura da página */
+  .privacy-page__content > * {
+    max-width: 780px;
+  }
+}
+
+@layer sections {
+  .privacy-page__intro,
+  .privacy-page__section p,
+  .privacy-page__section li {
+    max-width: 58ch;
+  }
+}
+
+@layer sections {
+  .privacy-page__intro {
+    max-width: 48ch;
+  }
+}

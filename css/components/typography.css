@@ -44,8 +44,18 @@
     margin-bottom: var(--space-3);
   }
 
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+
+  p, li, dd, blockquote {
+    text-wrap: pretty;
+  }
+
   .section-title {
-    font-size: var(--font-size-3xl);
+    font-size: var(--font-size-title);
+    line-height: 1.2;
+    letter-spacing: -0.01em;
     margin-bottom: var(--space-4);
   }
 
@@ -53,11 +63,5 @@
     font-size: var(--font-size-md);
     color: var(--color-text-muted);
     line-height: 1.6;
-  }
-
-  @media (min-width: 768px) {
-    .section-title {
-      font-size: var(--font-size-4xl);
-    }
   }
 }
