@@ -7,3 +7,6 @@
 # Local editor and operating-system metadata
 .DS_Store
 Thumbs.db
+
+# Cópia local da V1 (antes do Design V2); a V1 também está na tag v1-original
+backup-v1/

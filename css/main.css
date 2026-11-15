@@ -3,7 +3,7 @@
    Declaração das @layers e importação modular
    ========================================================================== */
 
-@layer reset, tokens, base, components, sections, utilities;
+@layer reset, tokens, base, components, sections, utilities, v2;
 
 @import url('./tokens.css');
 @import url('./reset.css');
@@ -30,3 +30,6 @@
 /* Utilitários */
 @import url('./utilities/animations.css');
 @import url('./utilities/responsive.css');
+
+/* Design V2 (camada própria, por último) */
+@import url('./sections/home-v2.css');

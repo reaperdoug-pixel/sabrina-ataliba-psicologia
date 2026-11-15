@@ -312,7 +312,7 @@
   }
 
   .accordion-item[open] {
-    border-color: rgba(28, 68, 60, 0.3);
+    border-color: rgba(36, 59, 71, 0.3);
   }
 
   .hero__image-card,
@@ -513,7 +513,7 @@
       content: '';
       position: fixed;
       inset: 0;
-      background-color: rgba(18, 45, 40, 0.5);
+      background-color: rgba(17, 24, 28, 0.5);
       opacity: 0;
       visibility: hidden;
       transition: opacity 200ms var(--ease-out), visibility 200ms;

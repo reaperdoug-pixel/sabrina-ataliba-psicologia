@@ -13,9 +13,9 @@ export function initWhatsAppTracking() {
         ? 'floating_button'
         : link.closest('.header')
         ? 'header_cta'
-        : link.closest('.hero')
+        : link.closest('.hero, .intro')
         ? 'hero_cta'
-        : link.closest('.about')
+        : link.closest('.about, .story')
         ? 'about_cta'
         : link.closest('.cta-section')
         ? 'bottom_cta'

@@ -10,16 +10,16 @@
     left: 0;
     width: 100%;
     height: var(--header-height);
-    background-color: rgba(250, 249, 246, 0.92);
+    background-color: rgba(246, 246, 242, 0.92);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-    border-bottom: 1px solid rgba(230, 226, 216, 0.6);
+    border-bottom: 1px solid rgba(217, 217, 208, 0.6);
     z-index: 1000;
     transition: all var(--transition-base);
   }
 
   .header.is-scrolled {
-    background-color: rgba(250, 249, 246, 0.98);
+    background-color: rgba(246, 246, 242, 0.98);
     box-shadow: var(--shadow-sm);
     height: calc(var(--header-height) - 10px);
   }
