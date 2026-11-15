@@ -20,6 +20,16 @@ export function initNavigation() {
   }
 
   dropdownToggles.forEach((btn) => {
+    // Quando "Serviços" é um link, o clique leva à seção; o submenu abre no
+    // hover e no foco pelo teclado (CSS). Tirar o foco após o clique com o
+    // mouse evita que o submenu fique aberto sobre a página.
+    if (btn.hasAttribute('href')) {
+      btn.addEventListener('click', (e) => {
+        if (e.detail > 0) btn.blur();
+      });
+      return;
+    }
+
     btn.addEventListener('click', (e) => {
       e.stopPropagation();
       const open = btn.getAttribute('aria-expanded') === 'true';
