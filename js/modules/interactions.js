@@ -6,6 +6,28 @@
 export function initInteractions() {
   initLiquidButtons();
   initNeuroExplorer();
+  initExclusiveQuestions();
+}
+
+/**
+ * Dúvidas frequentes: abrir uma pergunta fecha a anterior.
+ * Navegadores atuais já fazem isso sozinhos pelo atributo name do <details>;
+ * este trecho cobre os mais antigos.
+ */
+function initExclusiveQuestions() {
+  if ('name' in HTMLDetailsElement.prototype) return;
+
+  const questions = Array.from(document.querySelectorAll('details.question[name]'));
+  questions.forEach((question) => {
+    question.addEventListener('toggle', () => {
+      if (!question.open) return;
+      questions.forEach((other) => {
+        if (other !== question && other.getAttribute('name') === question.getAttribute('name')) {
+          other.open = false;
+        }
+      });
+    });
+  });
 }
 
 function initLiquidButtons() {
