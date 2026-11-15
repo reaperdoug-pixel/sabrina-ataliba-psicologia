@@ -184,8 +184,9 @@
     padding: 0.625rem 1.5rem;
   }
 
-  /* A linha de apoio da marca só aparece quando há folga ao lado do menu */
-  @media (min-width: 901px) and (max-width: 1320px) {
+  /* Com o menu aberto em linha, a linha de apoio da marca encostava no item 01:
+     ela aparece só no layout de celular/tablet, onde o menu fica recolhido */
+  @media (min-width: 901px) {
     .header__logo-name small {
       display: none;
     }
