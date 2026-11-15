@@ -5,31 +5,32 @@
 
 @layer tokens {
   :root {
-    /* Cores Primárias: Verde Floresta / Sálvia Acolhedor */
-    --color-primary: #1c443c;
-    --color-primary-rgb: 28, 68, 60;
-    --color-primary-light: #2a6157;
-    --color-primary-dark: #122d28;
-    --color-primary-subtle: #edf4f2;
+    /* Paleta Nórdico Neuro-Sereno (Design V2): Giz Quente, Ardósia Fjord & Ocre Cru */
+    /* Cores Primárias: Ardósia Fjord (azul petróleo mineral) */
+    --color-primary: #243b47;
+    --color-primary-rgb: 36, 59, 71;
+    --color-primary-light: #33525f;
+    --color-primary-dark: #11181c;
+    --color-primary-subtle: #e6ecee;
 
-    /* Cores de Destaque: Terracota Acolhedor */
-    --color-accent: #d47b5f;
-    --color-accent-rgb: 212, 123, 95;
-    --color-accent-hover: #be6549;
-    --color-accent-subtle: #fdf3f0;
+    /* Cores de Destaque: Ocre Cru / Âmbar terroso */
+    --color-accent: #9e6234;
+    --color-accent-rgb: 158, 98, 52;
+    --color-accent-hover: #86522a;
+    --color-accent-subtle: #f1ece4;
 
     /* Tons Neutros & Superfícies */
-    --color-bg: #faf9f6;
-    --color-bg-alt: #f4f1ea;
-    --color-surface: #ffffff;
-    --color-surface-hover: #fafafa;
-    --color-border: #e6e2d8;
-    --color-border-subtle: #f0ece3;
+    --color-bg: #f6f6f2;
+    --color-bg-alt: #eaeae2;
+    --color-surface: #fbfbf8;
+    --color-surface-hover: #f6f6f2;
+    --color-border: #d9d9d0;
+    --color-border-subtle: #e6e6de;
 
     /* Tipografia & Texto */
-    --color-text-main: #2d312e;
-    --color-text-muted: #5e6661;
-    --color-text-light: #87918b;
+    --color-text-main: #161d21;
+    --color-text-muted: #525d63;
+    --color-text-light: #6b757a;
     --color-text-inverse: #ffffff;
 
     /* Status & Feedback */
@@ -39,8 +40,8 @@
     --color-error-bg: #ffebee;
 
     /* Tipografia */
-    --font-heading: 'Lora', Georgia, serif;
-    --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-heading: 'Newsreader', Georgia, serif;
+    --font-body: 'Instrument Sans', system-ui, -apple-system, sans-serif;
 
     /* Escala Tipográfica Fluida */
     --font-size-xs: 0.8125rem;
@@ -58,9 +59,9 @@
     --font-size-display: clamp(2rem, 1.1rem + 3.6vw, 3.5rem);
     --font-size-title: clamp(1.75rem, 1.4rem + 1.5vw, 2.5rem);
 
-    /* Terracota escurecido: texto e botões com contraste >= 4.5:1 */
-    --color-accent-ink: #9c4f37;
-    --color-accent-ink-hover: #84402b;
+    /* Ocre escurecido: texto e botões com contraste >= 4.5:1 também sobre o fundo alternativo */
+    --color-accent-ink: #8a5329;
+    --color-accent-ink-hover: #6f4220;
 
     /* Ritmo vertical das seções e padrão único de card */
     --section-space: clamp(3.5rem, 2.25rem + 5vw, 5rem);
@@ -93,11 +94,11 @@
     --radius-full: 9999px;
 
     /* Sombras Elevadas */
-    --shadow-sm: 0 1px 2px rgba(28, 68, 60, 0.05);
-    --shadow-md: 0 4px 6px -1px rgba(28, 68, 60, 0.08), 0 2px 4px -2px rgba(28, 68, 60, 0.05);
-    --shadow-lg: 0 10px 15px -3px rgba(28, 68, 60, 0.08), 0 4px 6px -4px rgba(28, 68, 60, 0.04);
-    --shadow-xl: 0 20px 25px -5px rgba(28, 68, 60, 0.1), 0 8px 10px -6px rgba(28, 68, 60, 0.05);
-    --shadow-floating: 0 14px 34px rgba(28, 68, 60, 0.15);
+    --shadow-sm: 0 1px 2px rgba(22, 29, 33, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(22, 29, 33, 0.08), 0 2px 4px -2px rgba(22, 29, 33, 0.05);
+    --shadow-lg: 0 10px 15px -3px rgba(22, 29, 33, 0.08), 0 4px 6px -4px rgba(22, 29, 33, 0.04);
+    --shadow-xl: 0 20px 25px -5px rgba(22, 29, 33, 0.1), 0 8px 10px -6px rgba(22, 29, 33, 0.05);
+    --shadow-floating: 0 14px 34px rgba(22, 29, 33, 0.15);
 
     /* Transições */
     --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
@@ -107,5 +108,14 @@
     /* Layout */
     --container-max-width: 1200px;
     --header-height: 80px;
+
+    /* Design V2: tons editoriais e seções escuras */
+    --color-ink: #161d21;
+    --color-bg-soft: #f1ece4;
+    --color-dark-bg: #11181c;
+    --color-gold: #d1b07e;
+    --color-line: rgba(22, 29, 33, 0.13);
+    --color-line-inverse: rgba(255, 255, 255, 0.15);
+    --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
   }
 }

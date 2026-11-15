@@ -16,7 +16,7 @@
     scroll-behavior: smooth;
     /* Âncoras param abaixo do cabeçalho fixo */
     scroll-padding-top: calc(var(--header-height) + var(--space-2));
-    scrollbar-color: rgba(28, 68, 60, 0.45) var(--color-bg-alt);
+    scrollbar-color: rgba(36, 59, 71, 0.45) var(--color-bg-alt);
     -webkit-text-size-adjust: 100%;
     tab-size: 4;
   }
@@ -79,7 +79,7 @@
   }
 
   ::selection {
-    background-color: rgba(28, 68, 60, 0.18);
+    background-color: rgba(36, 59, 71, 0.18);
   }
 
   :focus:not(:focus-visible) {
