@@ -79,6 +79,7 @@ function initTabsPill() {
 export function swapPanel(current, next, panels) {
   if (!next) return;
   const host = next.parentElement;
+  const box = next.closest('.t-resize');
   clearTimeout(host._swapTimer);
 
   const show = () => {
@@ -95,11 +96,36 @@ export function swapPanel(current, next, panels) {
 
   current.classList.add('is-exit');
   host._swapTimer = setTimeout(() => {
+    const from = box ? box.offsetHeight : 0;
     show();
+    if (box) resizeTo(box, from);
     next.classList.add('is-enter-start');
     void next.offsetHeight;
     next.classList.remove('is-enter-start');
   }, cssMs('--text-swap-dur', 150));
+}
+
+/* ---------- Card resize: altura do cartão acompanha o texto ----------
+   height: auto não anima; então fixa a altura antiga, mede a nova e
+   deixa o CSS (.t-resize) fazer a interpolação. No fim volta ao auto. */
+function resizeTo(box, from) {
+  clearTimeout(box._resizeTimer);
+  box.style.height = '';
+  const to = box.offsetHeight;
+  if (Math.abs(to - from) < 1) {
+    box.classList.remove('is-resizing');
+    return;
+  }
+
+  box.classList.add('is-resizing');
+  box.style.height = `${from}px`;
+  void box.offsetHeight;
+  box.style.height = `${to}px`;
+
+  box._resizeTimer = setTimeout(() => {
+    box.style.height = '';
+    box.classList.remove('is-resizing');
+  }, cssMs('--resize-dur', 300));
 }
 
 /* ---------- Accordion expand: dúvidas frequentes ----------

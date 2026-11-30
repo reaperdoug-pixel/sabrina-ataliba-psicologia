@@ -6056,6 +6056,10 @@
     --acc-chevron: 250ms;
     --acc-ease: cubic-bezier(0.22, 1, 0.36, 1);
 
+    /* Card resize */
+    --resize-dur: 300ms;
+    --resize-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
     /* Text states swap */
     --text-swap-dur: 150ms;
     --text-swap-translate-y: 4px;
@@ -6154,6 +6158,18 @@
 
   @media (prefers-reduced-motion: reduce) {
     .t-tabs-pill, .t-tab { transition: none !important; }
+  }
+
+  /* ---------- 01 · Card resize ---------- */
+  .t-resize {
+    transition:
+      width  var(--resize-dur) var(--resize-ease),
+      height var(--resize-dur) var(--resize-ease);
+    will-change: width, height;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .t-resize { transition: none !important; }
   }
 
   /* ---------- 04 · Text states swap ---------- */
@@ -6336,6 +6352,11 @@
 
   .neuro__panel.t-text-swap[hidden] {
     display: none;
+  }
+
+  /* Enquanto a altura anima, o texto maior não vaza por cima dos passos */
+  .neuro.t-resize.is-resizing {
+    overflow: hidden;
   }
 
   /* ---------- Dúvidas frequentes ----------
