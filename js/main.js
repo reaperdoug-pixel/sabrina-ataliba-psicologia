@@ -7,6 +7,7 @@ import { initWhatsAppTracking } from './modules/whatsapp-tracking.js';
 import { initContactForm } from './modules/contact-form.js';
 import { initScrollEffects } from './modules/scroll-effects.js';
 import { initInteractions } from './modules/interactions.js';
+import { initTransitions } from './modules/transitions.js';
 
 function safeExecute(fnName, fn) {
   try {
@@ -22,4 +23,5 @@ document.addEventListener('DOMContentLoaded', () => {
   safeExecute('initWhatsAppTracking', initWhatsAppTracking);
   safeExecute('initContactForm', initContactForm);
   safeExecute('initInteractions', initInteractions);
+  safeExecute('initTransitions', initTransitions);
 });
