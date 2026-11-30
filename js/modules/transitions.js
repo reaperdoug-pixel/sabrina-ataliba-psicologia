@@ -72,6 +72,36 @@ function initTabsPill() {
   });
 }
 
+/* ---------- Text states swap: texto das abas ----------
+   Cada aba tem seu parágrafo; em vez de trocar textContent, o parágrafo
+   atual sai (is-exit) e, depois de --text-swap-dur, o próximo aparece
+   já embaixo (is-enter-start) e sobe para o lugar. */
+export function swapPanel(current, next, panels) {
+  if (!next) return;
+  const host = next.parentElement;
+  clearTimeout(host._swapTimer);
+
+  const show = () => {
+    panels.forEach((panel) => {
+      panel.classList.remove('is-exit', 'is-enter-start');
+      panel.hidden = panel !== next;
+    });
+  };
+
+  if (!current || current === next || reduceMotion.matches) {
+    show();
+    return;
+  }
+
+  current.classList.add('is-exit');
+  host._swapTimer = setTimeout(() => {
+    show();
+    next.classList.add('is-enter-start');
+    void next.offsetHeight;
+    next.classList.remove('is-enter-start');
+  }, cssMs('--text-swap-dur', 150));
+}
+
 /* ---------- Accordion expand: dúvidas frequentes ----------
    O <details> só fecha depois que o painel recolhe. A regra "uma aberta
    por vez" sai do atributo name (que fecha sem animar) e passa para cá. */

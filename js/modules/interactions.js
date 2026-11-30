@@ -4,6 +4,8 @@
  * e o explorador de funções da avaliação neuropsicológica.
  * (O FAQ "uma aberta por vez" agora fica em transitions.js.)
  */
+import { swapPanel } from './transitions.js';
+
 export function initInteractions() {
   initLiquidButtons();
   initNeuroExplorer();
@@ -50,15 +52,22 @@ function initNeuroExplorer() {
     const panels = Array.from(root.querySelectorAll('[role="tabpanel"]'));
     if (tabs.length === 0 || panels.length === 0) return;
 
-    const select = (tab, moveFocus = false) => {
+    const select = (tab, moveFocus = false, animate = true) => {
       tabs.forEach((item) => {
         const active = item === tab;
         item.setAttribute('aria-selected', String(active));
         item.tabIndex = active ? 0 : -1;
       });
-      panels.forEach((panel) => {
-        panel.hidden = panel.id !== tab.getAttribute('aria-controls');
-      });
+      const next = panels.find((panel) => panel.id === tab.getAttribute('aria-controls'));
+      const current = panels.find((panel) => !panel.hidden && !panel.classList.contains('is-enter-start'));
+      if (animate && root.classList.contains('is-enhanced')) {
+        // Texto sai para cima e o novo entra por baixo (transitions.js)
+        swapPanel(current, next, panels);
+      } else {
+        panels.forEach((panel) => {
+          panel.hidden = panel !== next;
+        });
+      }
       if (moveFocus) tab.focus();
     };
 
@@ -79,7 +88,7 @@ function initNeuroExplorer() {
       });
     });
 
+    select(tabs.find((tab) => tab.getAttribute('aria-selected') === 'true') || tabs[0], false, false);
     root.classList.add('is-enhanced');
-    select(tabs.find((tab) => tab.getAttribute('aria-selected') === 'true') || tabs[0]);
   });
 }
