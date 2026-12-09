@@ -42,7 +42,7 @@ Não use a versão colorida sobre o ocre: o arco ocre desaparece.
 - **Nome:** Newsreader Semibold.
 - **Linha de apoio:** Instrument Sans Medium, em caixa alta e espaçada.
 - **Licença:** as duas fontes vêm do Google Fonts, com licença livre (SIL OFL), que permite uso em logo.
-- **Atenção:** nos SVG das assinaturas o nome ainda é texto vivo. Antes de enviar para gráfica ou terceiros, converta em contornos (num editor como o Inkscape: Caminho → Objeto em caminho) com a Newsreader instalada. Sem a fonte instalada, o computador troca por uma serifada parecida.
+- **Arquivos prontos:** nos SVG das assinaturas e em todas as artes de `brand/print/` o nome já está em contornos, então não depende de fonte instalada. As fontes estão em `brand/print/fonts/`.
 
 ## 6. Não faça
 - Não espelhe o símbolo: espelhado, ele vira um "2".
