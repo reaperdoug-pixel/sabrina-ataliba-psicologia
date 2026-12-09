@@ -106,28 +106,48 @@
   }
 
   /* ---------- Cabeçalho ---------- */
+  /* Símbolo "S diálogo": dois arcos (ardósia e ocre) que se encaixam. Ver brand/logo/GUIA-DE-USO.md */
   .header__logo-mark {
-    width: 40px;
+    width: 26px;
     height: 40px;
     flex-shrink: 0;
-    display: grid;
-    place-items: center;
-    border-radius: 50%;
-    border: 1px solid rgba(var(--color-primary-rgb), 0.25);
-    font-family: var(--font-heading);
-    font-style: italic;
-    font-size: 1.25rem;
-    color: var(--color-primary);
-    transition: background-color 0.5s var(--ease-calm), color 0.5s var(--ease-calm);
+    overflow: visible;
+  }
+
+  .logo-arc {
+    transition: transform 0.6s var(--ease-calm), fill 0.5s var(--ease-calm);
+  }
+
+  .header__logo-mark .logo-arc--top {
+    fill: var(--color-primary);
+  }
+
+  .header__logo-mark .logo-arc--bottom {
+    fill: var(--color-accent);
   }
 
   .header__logo:hover {
     opacity: 1;
   }
 
-  .header__logo:hover .header__logo-mark {
-    background-color: var(--color-primary);
-    color: var(--color-bg);
+  /* No hover, os dois arcos se aproximam um pouco: a conversa acontece */
+  .header__logo:hover .logo-arc--top {
+    transform: translateY(8px);
+  }
+
+  .header__logo:hover .logo-arc--bottom {
+    transform: translateY(-8px);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .logo-arc {
+      transition: none;
+    }
+
+    .header__logo:hover .logo-arc--top,
+    .header__logo:hover .logo-arc--bottom {
+      transform: none;
+    }
   }
 
   .header__logo-name {
@@ -224,10 +244,18 @@
   }
 
   .footer__logo-mark {
-    font-family: var(--font-heading);
-    font-style: italic;
-    font-size: 1.5rem;
-    color: var(--color-gold);
+    width: 22px;
+    height: 34px;
+    flex-shrink: 0;
+  }
+
+  /* Versão invertida para fundo escuro: giz em cima, dourado embaixo */
+  .footer__logo-mark .logo-arc--top {
+    fill: var(--color-bg);
+  }
+
+  .footer__logo-mark .logo-arc--bottom {
+    fill: var(--color-gold);
   }
 
   .footer__logo-text {

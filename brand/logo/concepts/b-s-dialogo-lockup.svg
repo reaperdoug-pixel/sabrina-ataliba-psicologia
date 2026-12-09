@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 256" width="1000" height="256">
+<g transform="translate(24 40) scale(0.69)">
+<path d="M164 47.6A56 56 0 1 0 128 146.5" fill="none" stroke="#000" stroke-width="24" stroke-linecap="round"/>
+<path d="M92 208.4A56 56 0 1 0 128 109.5" fill="none" stroke="#000" stroke-width="24" stroke-linecap="round"/>
+</g>
+<text x="232" y="146" font-family="Newsreader, Georgia, serif" font-size="92" font-weight="600" letter-spacing="-2" fill="#000">Sabrina Ataliba</text>
+<text x="236" y="196" font-family="Instrument Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="500" letter-spacing="3" fill="#000">PSICÓLOGA CLÍNICA &amp; NEUROPSICÓLOGA</text>
+</svg>

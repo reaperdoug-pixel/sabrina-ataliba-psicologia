@@ -1,0 +1,31 @@
+{
+  "brand": "Sabrina Ataliba",
+  "tagline": "Psicóloga clínica & neuropsicóloga",
+  "brief": "Psicoterapia online para adultos e adolescentes e avaliação neuropsicológica presencial no RJ. A marca precisa transmitir escuta, serenidade e rigor científico, sem os clichês da área (cérebro, borboleta, lótus, Ψ genérico).",
+  "adjectives": ["acolhedora", "serena", "científica", "humana"],
+  "criteria": "Sucesso: ser reconhecível em 16 px, funcionar em uma cor, combinar com a paleta ardósia e ocre do site e se diferenciar do Ψ que quase todos os colegas usam.",
+  "industry": "health",
+  "nav": ["Como posso ajudar", "Serviços", "Contato"],
+  "brand_color": "#243B47",
+  "greyscale": false,
+  "designer": "Proposta de identidade",
+  "round": 2,
+  "concepts": [
+    {
+      "name": "S diálogo",
+      "symbol": "kit/svg/sabrina-symbol-color.svg",
+      "lockup": "kit/svg/sabrina-color-horizontal.svg",
+      "symbol_on_tile": "kit/svg/sabrina-symbol-reversed.svg",
+      "lockup_on_dark": "kit/svg/sabrina-reversed-horizontal.svg",
+      "tile_color": "#243B47",
+      "idea": "Dois arcos que se encaixam formam o S de Sabrina: duas vozes, uma conversa.",
+      "rationale": [
+        "Ardósia e ocre: a terapeuta e a pessoa atendida, em diálogo",
+        "Os arcos se encaixam sem se tocar: proximidade com respeito ao espaço de cada um",
+        "Mesmo raio e mesma espessura nos dois arcos; o de baixo é o de cima girado 180°"
+      ]
+    }
+  ],
+  "recommendation": "S diálogo, com o símbolo pequeno (traço mais grosso) no favicon e ardósia + ocre como par de cores fixo.",
+  "next_steps": ["Aplicar no site (cabeçalho, rodapé, favicon)", "Converter o nome em contornos se for usar fora do site", "Busca de marca registrada no INPI antes de imprimir material"]
+}
