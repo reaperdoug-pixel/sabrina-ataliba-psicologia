@@ -1,0 +1,7 @@
+# Arquivos do repositório que não fazem parte do site publicado.
+# Documentos internos (proposta comercial, requisitos, relatórios)
+docs
+# Ferramentas de desenvolvimento
+scripts
+.claude
+netlify.toml
