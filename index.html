@@ -723,9 +723,10 @@
                 </div>
 
                 <div class="reach__form-card fade-in">
-                    <!-- data-mode="whatsapp": monta a mensagem e abre a conversa (modelo do Design V2).
-                         Para voltar ao envio por e-mail (Formspree), troque para data-mode="formspree". -->
-                    <form class="reach__form" id="contact-form" action="https://formspree.io/f/xbgjklzr" method="POST" data-mode="whatsapp">
+                    <!-- O formulário só monta a mensagem e abre a conversa no WhatsApp (js/modules/contact-form.js).
+                         Sem action de propósito: os dados nunca saem do navegador por envio padrão, como promete
+                         a Política de Privacidade. O botão nasce desabilitado e o JS o habilita. -->
+                    <form class="reach__form" id="contact-form" method="post" data-mode="whatsapp">
                         <!-- Honeypot anti-spam invisível -->
                         <input type="text" name="_gotcha" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
 
@@ -772,9 +773,12 @@
                         </div>
 
                         <div id="form-status" class="form-status" aria-live="polite"></div>
+                        <noscript>
+                            <p class="form-status is-error" style="display:block">Este formulário precisa de JavaScript para montar a mensagem. Use o botão “Prefiro falar pelo WhatsApp” logo abaixo.</p>
+                        </noscript>
 
                         <div class="reach__actions">
-                            <button type="submit" class="btn btn--accent btn--lg btn-liquid btn-liquid--to-primary reach__submit">
+                            <button type="submit" class="btn btn--accent btn--lg btn-liquid btn-liquid--to-primary reach__submit" disabled>
                                 <span class="btn-liquid__ripple" aria-hidden="true"></span>
                                 <span class="btn-liquid__content">Enviar mensagem</span>
                             </button>

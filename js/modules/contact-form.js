@@ -1,13 +1,13 @@
 /**
- * Contact Form Module (Formspree Integration)
- * Envio assíncrono via Fetch, proteção honeypot e feedback acessível.
+ * Contact Form Module
+ * Monta a mensagem com os campos e abre a conversa no WhatsApp da Sabrina.
+ * Nada é enviado a servidor (ver Política de Privacidade).
  */
 import { Analytics } from '../utils/analytics.js';
 
 const WHATSAPP_NUMBER = '5521977441165';
 
 /**
- * Modo WhatsApp (data-mode="whatsapp" no <form>): nada é enviado a servidor.
  * A mensagem é montada com os campos e a conversa abre em nova aba.
  */
 function sendViaWhatsApp(form, statusDiv) {
@@ -57,7 +57,9 @@ export function initContactForm() {
   const submitBtn = form.querySelector('button[type="submit"]');
   const statusDiv = document.getElementById('form-status');
 
-  form.addEventListener('submit', async (e) => {
+  form.addEventListener('submit', (e) => {
+    // Nunca deixa o navegador enviar o formulário: os dados não saem daqui
+    // por envio padrão, só pela conversa que a pessoa confirma no WhatsApp.
     e.preventDefault();
 
     // Honeypot anti-spam: se o campo oculto estiver preenchido, é um bot
@@ -67,65 +69,10 @@ export function initContactForm() {
       return;
     }
 
-    // Design V2: o formulário monta a mensagem e abre a conversa no WhatsApp
-    if (form.dataset.mode === 'whatsapp') {
-      sendViaWhatsApp(form, statusDiv);
-      return;
-    }
-
-    const formData = new FormData(form);
-    const originalBtnText = submitBtn.innerHTML;
-
-    // Estado de carregamento
-    submitBtn.classList.add('btn--loading');
-    submitBtn.disabled = true;
-    if (statusDiv) {
-      statusDiv.className = 'form-status';
-      statusDiv.style.display = 'none';
-    }
-
-    try {
-      const response = await fetch(form.action, {
-        method: 'POST',
-        body: formData,
-        headers: {
-          'Accept': 'application/json'
-        }
-      });
-
-      if (response.ok) {
-        // Sucesso
-        form.reset();
-        if (statusDiv) {
-          statusDiv.className = 'form-status is-success';
-          statusDiv.innerHTML = '✓ Mensagem enviada com sucesso! Em breve a Psicóloga Sabrina entrará em contato.';
-          statusDiv.style.display = 'block';
-        }
-
-        Analytics.track('form_submit', {
-          form_name: 'contact_form',
-          status: 'success'
-        });
-      } else {
-        const data = await response.json();
-        throw new Error(data.error || 'Erro ao enviar mensagem.');
-      }
-    } catch (error) {
-      console.error('[Formspree Error]', error);
-      if (statusDiv) {
-        statusDiv.className = 'form-status is-error';
-        statusDiv.innerHTML = '✕ Ocorreu um erro ao enviar sua mensagem. Por favor, tente novamente ou entre em contato direto pelo WhatsApp.';
-        statusDiv.style.display = 'block';
-      }
-
-      Analytics.track('form_submit', {
-        form_name: 'contact_form',
-        status: 'error'
-      });
-    } finally {
-      submitBtn.classList.remove('btn--loading');
-      submitBtn.disabled = false;
-      submitBtn.innerHTML = originalBtnText;
-    }
+    sendViaWhatsApp(form, statusDiv);
   });
+
+  // O botão nasce desabilitado no HTML; só libera depois que o envio acima
+  // está ligado. Sem JavaScript, o formulário não consegue ser enviado.
+  if (submitBtn) submitBtn.disabled = false;
 }
