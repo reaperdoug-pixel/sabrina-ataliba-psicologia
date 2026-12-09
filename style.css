@@ -4040,7 +4040,20 @@
     }
   }
 
-  @media (min-width: 901px) and (max-width: 1180px) {
+  /* Espaço mínimo garantido entre o nome e o menu, em qualquer largura */
+  @media (min-width: 901px) {
+    .header__container {
+      gap: var(--space-6);
+    }
+
+    .header__logo {
+      flex-shrink: 0;
+    }
+  }
+
+  /* Entre 901 e 1240 px o menu completo não cabe ao lado do nome:
+     some a numeração (decorativa) e o espaçamento aperta */
+  @media (min-width: 901px) and (max-width: 1240px) {
     .header__nav,
     .header__menu {
       gap: var(--space-4);
@@ -4048,7 +4061,37 @@
 
     .header__link,
     .header__dropdown-toggle {
-      letter-spacing: 0.05em;
+      letter-spacing: 0.04em;
+    }
+
+    .header__num {
+      display: none;
+    }
+
+    .header__cta {
+      padding: 0.625rem 1.125rem;
+    }
+  }
+
+  /* Telas mais estreitas: nome um pouco menor e menu mais junto */
+  @media (min-width: 901px) and (max-width: 1060px) {
+    .header__logo {
+      gap: var(--space-2);
+    }
+
+    .header__logo-name {
+      font-size: 1.25rem;
+    }
+
+    .header__nav,
+    .header__menu {
+      gap: var(--space-3);
+    }
+
+    .header__link,
+    .header__dropdown-toggle {
+      font-size: 0.6875rem;
+      letter-spacing: 0.03em;
     }
   }
 
@@ -4545,10 +4588,20 @@
     inset: 0;
     display: grid;
     place-items: center;
-    font-family: var(--font-heading);
-    font-style: italic;
-    font-size: 1.375rem;
-    color: var(--color-accent);
+  }
+
+  /* Símbolo da marca no centro do selo (fundo claro: ardósia + ocre) */
+  .seal__mark svg {
+    width: 15px;
+    height: 23px;
+  }
+
+  .seal__mark .logo-arc--top {
+    fill: var(--color-primary);
+  }
+
+  .seal__mark .logo-arc--bottom {
+    fill: var(--color-accent);
   }
 
   .portrait__arch {
@@ -4877,10 +4930,19 @@
     place-items: center;
     border-radius: 50%;
     background-color: var(--color-primary);
-    color: var(--color-bg);
-    font-family: var(--font-heading);
-    font-style: italic;
-    font-size: 1.5rem;
+  }
+
+  .paths__open-mark svg {
+    width: 16px;
+    height: 24px;
+  }
+
+  .paths__open-mark .logo-arc--top {
+    fill: var(--color-bg);
+  }
+
+  .paths__open-mark .logo-arc--bottom {
+    fill: var(--color-gold);
   }
 
   .paths__open h3 {
