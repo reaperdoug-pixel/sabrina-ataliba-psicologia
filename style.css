@@ -4032,6 +4032,40 @@
     padding: 0.625rem 1.5rem;
   }
 
+  /* Política de privacidade: no celular o texto inteiro não cabe ao lado do nome */
+  .header__contact {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  .header__contact-short {
+    display: none;
+  }
+
+  @media (max-width: 600px) {
+    .header__contact {
+      padding: 0.625rem 1.25rem;
+    }
+
+    .header__contact-full {
+      display: none;
+    }
+
+    .header__contact-short {
+      display: inline;
+    }
+  }
+
+  @media (max-width: 359px) {
+    .header__container:has(.header__contact) {
+      padding-inline: var(--space-4);
+    }
+
+    .header__contact {
+      padding-inline: 0.875rem;
+    }
+  }
+
   /* Com o menu aberto em linha, a linha de apoio da marca encostava no item 01:
      ela aparece só no layout de celular/tablet, onde o menu fica recolhido */
   @media (min-width: 901px) {
