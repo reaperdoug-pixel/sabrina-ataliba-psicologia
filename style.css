@@ -4147,6 +4147,33 @@
     color: var(--color-gold);
   }
 
+  /* Crédito da DegeHub, que desenvolve o site: discreto, abaixo da assinatura da Sabrina */
+  .footer__made {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    margin-top: var(--space-6);
+    font-size: var(--font-size-sm);
+    color: rgba(255, 255, 255, 0.6);
+  }
+
+  .footer__made-mark {
+    flex-shrink: 0;
+    color: var(--color-gold);
+  }
+
+  .footer__made strong {
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  @media (min-width: 768px) {
+    .footer__made {
+      justify-content: flex-start;
+    }
+  }
+
   .footer__emergency {
     background-color: rgba(255, 255, 255, 0.05);
     border-color: rgba(255, 255, 255, 0.1);
